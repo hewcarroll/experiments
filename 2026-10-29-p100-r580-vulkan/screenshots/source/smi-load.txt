@@ -1,0 +1,3 @@
+$ nvidia-smi --query-gpu=name,driver_version,temperature.gpu,clocks.sm,power.draw,clocks_event_reasons.active --format=csv
+name, driver_version, temperature.gpu, clocks.current.sm [MHz], power.draw [W], clocks_event_reasons.active
+Tesla P100-PCIE-16GB, 580.159.03, 67, 1328 MHz, 176.09 W, 0x0000000000000000

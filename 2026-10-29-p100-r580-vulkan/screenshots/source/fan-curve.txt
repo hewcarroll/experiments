@@ -1,0 +1,7 @@
+$ H=$(dirname $(grep -l nct6798 /sys/class/hwmon/hwmon*/name)); echo "pwm4 (CHA_FAN2, the Noctua) follows temp$(cat $H/pwm4_temp_sel): $(cat $H/temp9_label), now $(( $(cat $H/temp9_input) / 1000 )) C"; for i in 1 2 3 4 5; do echo "  BIOS curve point $i: $(( $(cat $H/pwm4_auto_point${i}_temp) / 1000 )) C -> duty $(cat $H/pwm4_auto_point${i}_pwm)/255"; done
+pwm4 (CHA_FAN2, the Noctua) follows temp9: PECI Agent 0 Calibration, now 28 C
+  BIOS curve point 1: 20 C -> duty 51/255
+  BIOS curve point 2: 55 C -> duty 178/255
+  BIOS curve point 3: 60 C -> duty 255/255
+  BIOS curve point 4: 100 C -> duty 255/255
+  BIOS curve point 5: 125 C -> duty 255/255

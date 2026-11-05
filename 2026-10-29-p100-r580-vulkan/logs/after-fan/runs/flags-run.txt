@@ -1,0 +1,13 @@
+cool at 39C 19:34:34
+base start 19:34:34
+cool at 45C 19:34:47
+fa_on start 19:34:47
+cool at 48C 19:35:00
+fa_off start 19:35:00
+cool at 50C 19:35:13
+ub256 start 19:35:13
+cool at 51C 19:35:28
+no_f16 start 19:35:28
+cool at 52C 19:35:47
+base2 start 19:35:47
+done 19:35:58

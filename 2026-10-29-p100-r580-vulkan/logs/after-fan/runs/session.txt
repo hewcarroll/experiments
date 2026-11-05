@@ -1,0 +1,9 @@
+== probe 19:14:56
+== wait for idle (<=40 C) 19:14:57
+idle at 38 C 19:14:57
+== sustained 30 x 512 on production 19:14:57
+== 3B settings 19:34:17
+== 3B speculation/slots 19:35:58
+== 14B window lms 19:38:34
+== 14B window up 19:43:55
+== done 19:47:24; production active {"status":"ok"}

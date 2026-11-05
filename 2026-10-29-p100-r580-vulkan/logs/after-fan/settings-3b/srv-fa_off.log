@@ -1,0 +1,71 @@
+0.00.042.249 I srv          init: using 15 threads for HTTP server
+0.00.042.309 I srv         start: binding port with default address family
+0.00.043.423 I srv  llama_server: loading model
+0.00.043.426 I srv    load_model: loading model '/home/hew/.lmstudio/models/vision/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf'
+0.00.043.441 I common_init_result: fitting params to device memory ...
+0.00.043.442 I common_init_result: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+0.00.317.272 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.790.099 W llama_context: n_ctx_seq (4096) < n_ctx_train (128000) -- the full capacity of the model will not be utilized
+0.00.808.444 I common_init_from_params: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+0.00.833.563 I srv    load_model: initializing slots, n_slots = 1
+0.00.858.040 W common_speculative_init: no implementations specified for speculative decoding
+0.00.858.047 I slot   load_model: id  0 | task -1 | new slot, n_ctx = 4096
+0.00.858.100 I srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+0.00.858.100 I srv    load_model: use `--cache-ram 0` to disable the prompt cache
+0.00.858.101 I srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+0.00.858.102 I srv    load_model: context checkpoints enabled, max = 32, min spacing = 256
+0.00.858.127 W srv          init: --cache-idle-slots requires --kv-unified, disabling
+0.00.862.496 I init: chat template, example_format: '<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+'
+0.00.863.922 I srv          init: init: chat template, thinking = 0
+0.00.863.951 I srv  llama_server: model loaded
+0.00.863.954 I srv  llama_server: server is listening on http://127.0.0.1:18081
+0.00.863.959 I srv  update_slots: all slots are idle
+0.01.094.629 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = -1
+0.01.094.630 I srv  get_availabl: updating prompt cache
+0.01.094.633 I srv          load:  - looking for better prompt, base f_keep = -1.000, sim = 0.000
+0.01.094.636 I srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 4096 tokens, 8589934592 est)
+0.01.094.636 I srv  get_availabl: prompt cache update took 0.01 ms
+0.01.094.656 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.03.171.258 I slot print_timing: id  0 | task 0 | prompt eval time =    1908.54 ms /  1719 tokens (    1.11 ms per token,   900.69 tokens per second)
+0.03.171.266 I slot print_timing: id  0 | task 0 |        eval time =     168.04 ms /    16 tokens (   10.50 ms per token,    95.22 tokens per second)
+0.03.171.268 I slot print_timing: id  0 | task 0 |       total time =    2076.58 ms /  1735 tokens
+0.03.171.272 I slot print_timing: id  0 | task 0 |    graphs reused =         15
+0.03.171.375 I slot      release: id  0 | task 0 | stop processing: n_tokens = 1734, truncated = 0
+0.03.171.385 I srv  update_slots: all slots are idle
+0.03.234.215 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.991
+0.03.234.238 I slot launch_slot_: id  0 | task 18 | processing task, is_child = 0
+0.06.271.053 I slot print_timing: id  0 | task 18 | n_decoded =    100, tg =  88.22 t/s
+0.06.591.125 I slot print_timing: id  0 | task 18 | prompt eval time =    1903.21 ms /  1719 tokens (    1.11 ms per token,   903.21 tokens per second)
+0.06.591.131 I slot print_timing: id  0 | task 18 |        eval time =    1453.66 ms /   128 tokens (   11.36 ms per token,    88.05 tokens per second)
+0.06.591.133 I slot print_timing: id  0 | task 18 |       total time =    3356.87 ms /  1847 tokens
+0.06.591.134 I slot print_timing: id  0 | task 18 |    graphs reused =        140
+0.06.591.216 I slot      release: id  0 | task 18 | stop processing: n_tokens = 1846, truncated = 0
+0.06.591.232 I srv  update_slots: all slots are idle
+0.06.598.279 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.931
+0.06.598.323 I slot launch_slot_: id  0 | task 148 | processing task, is_child = 0
+0.09.640.926 I slot print_timing: id  0 | task 148 | n_decoded =    100, tg =  88.17 t/s
+0.09.963.882 I slot print_timing: id  0 | task 148 | prompt eval time =    1908.44 ms /  1719 tokens (    1.11 ms per token,   900.73 tokens per second)
+0.09.963.891 I slot print_timing: id  0 | task 148 |        eval time =    1457.10 ms /   128 tokens (   11.38 ms per token,    87.85 tokens per second)
+0.09.963.893 I slot print_timing: id  0 | task 148 |       total time =    3365.54 ms /  1847 tokens
+0.09.963.894 I slot print_timing: id  0 | task 148 |    graphs reused =        265
+0.09.964.028 I slot      release: id  0 | task 148 | stop processing: n_tokens = 1846, truncated = 0
+0.09.964.052 I srv  update_slots: all slots are idle
+0.09.972.293 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.931
+0.09.972.306 I slot launch_slot_: id  0 | task 278 | processing task, is_child = 0
+0.13.000.412 I slot print_timing: id  0 | task 278 | n_decoded =    100, tg =  88.94 t/s
+0.13.327.282 I slot print_timing: id  0 | task 278 | prompt eval time =    1903.71 ms /  1719 tokens (    1.11 ms per token,   902.97 tokens per second)
+0.13.327.292 I slot print_timing: id  0 | task 278 |        eval time =    1451.24 ms /   128 tokens (   11.34 ms per token,    88.20 tokens per second)
+0.13.327.293 I slot print_timing: id  0 | task 278 |       total time =    3354.96 ms /  1847 tokens
+0.13.327.294 I slot print_timing: id  0 | task 278 |    graphs reused =        390
+0.13.327.430 I slot      release: id  0 | task 278 | stop processing: n_tokens = 1846, truncated = 0
+0.13.327.446 I srv  update_slots: all slots are idle
+0.13.337.614 I srv    operator(): operator(): cleaning up before exit...

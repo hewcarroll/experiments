@@ -1,0 +1,11 @@
+spec_none start 19:35:59
+ngram_simple start 19:36:17
+ngram_simple_n4 start 19:36:34
+ngram_map_k start 19:36:51
+ngram_mod start 19:37:13
+ngram_cache start 19:37:31
+par4 conc=1 start 19:37:49
+par4 conc=2 start 19:37:58
+par4 conc=4 start 19:38:08
+spec_none2 start 19:38:17
+done 19:38:34

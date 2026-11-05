@@ -1,0 +1,10 @@
+{"label": "noctua-2026-11-04", "i": 0, "start": 1793806148.3, "wall_s": 26.06, "prompt_n": 1719, "pp_tok_s": 245.3, "gen_n": 512, "tg_tok_s": 26.91}
+{"label": "noctua-2026-11-04", "i": 1, "start": 1793806174.4, "wall_s": 25.92, "prompt_n": 1719, "pp_tok_s": 249.8, "gen_n": 512, "tg_tok_s": 26.9}
+{"label": "noctua-2026-11-04", "i": 2, "start": 1793806200.3, "wall_s": 25.95, "prompt_n": 1719, "pp_tok_s": 248.9, "gen_n": 512, "tg_tok_s": 26.91}
+{"label": "noctua-2026-11-04", "i": 3, "start": 1793806226.3, "wall_s": 25.95, "prompt_n": 1719, "pp_tok_s": 248.7, "gen_n": 512, "tg_tok_s": 26.9}
+{"label": "noctua-2026-11-04", "i": 4, "start": 1793806252.2, "wall_s": 26.87, "prompt_n": 1719, "pp_tok_s": 247.3, "gen_n": 512, "tg_tok_s": 25.72}
+{"label": "noctua-2026-11-04", "i": 5, "start": 1793806279.1, "wall_s": 30.5, "prompt_n": 1719, "pp_tok_s": 217.9, "gen_n": 512, "tg_tok_s": 22.66}
+{"label": "noctua-2026-11-04", "i": 6, "start": 1793806309.6, "wall_s": 33.0, "prompt_n": 1719, "pp_tok_s": 204.6, "gen_n": 512, "tg_tok_s": 20.83}
+{"label": "noctua-2026-11-04", "i": 7, "start": 1793806342.6, "wall_s": 34.09, "prompt_n": 1719, "pp_tok_s": 197.1, "gen_n": 512, "tg_tok_s": 20.19}
+{"label": "noctua-2026-11-04", "i": 8, "start": 1793806376.7, "wall_s": 34.42, "prompt_n": 1719, "pp_tok_s": 195.6, "gen_n": 512, "tg_tok_s": 19.98}
+{"label": "noctua-2026-11-04", "i": 9, "start": 1793806411.1, "wall_s": 35.16, "prompt_n": 1719, "pp_tok_s": 188.8, "gen_n": 512, "tg_tok_s": 19.66}

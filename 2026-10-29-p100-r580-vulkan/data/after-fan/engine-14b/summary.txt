@@ -1,0 +1,20 @@
+config         workload          pp tok/s  gen tg tok/s draft  acc   wall  same  thermal
+lms_base       pp-probe             185.7   16    30.04  None None    2.6  yes   54->57C, 139 W avg
+lms_base       extract-thermal      227.2  509    27.57  None None   22.7  yes   57->61C, 177 W avg
+lms_base       freewrite             85.8  284    28.31  None None  10.95  yes   59->62C, 174 W avg
+lms_spec       pp-probe             186.6   16    29.54  None None   2.59  yes   55->59C, 131 W avg
+lms_spec       extract-thermal      227.1  509    34.63   315  238  18.92  yes   59->62C, 178 W avg
+lms_spec       freewrite             85.6  284    27.84    18    3  11.13  yes   59->63C, 183 W avg
+lms_par4       freewrite             46.7  284    13.53  None None  22.51  yes   55->64C, 193 W avg
+lms_par4       freewrite             46.7  284    13.53  None None  22.51  yes   55->64C, 193 W avg
+lms_par4       freewrite             46.7  284    13.53  None None  22.51  yes   55->64C, 193 W avg
+lms_par4       freewrite             46.7  284    13.53  None None  22.51  yes   55->64C, 193 W avg
+lms_par4       freewrite                  1136                      22.51  AGGREGATE 50.46 tok/s over 4 streams
+up_nodot       pp-probe             226.5   16    27.84  None None   2.24  yes   51->53C, 144 W avg
+up_nodot       extract-thermal      241.0  509    27.37  None None  22.54  yes   52->59C, 174 W avg
+up_nodot       freewrite             80.7  292    28.04  None None  11.33  NO    58->60C, 175 W avg
+up_dot         pp-probe              18.3   16    19.47  None None  21.21  yes   51->53C, 73 W avg
+up_dot         freewrite              6.4  263    19.65  None None  23.82  NO    51->57C, 116 W avg
+up_nodot_spec  pp-probe             202.9   16    27.54  None None   2.43  yes   51->56C, 134 W avg
+up_nodot_spec  extract-thermal      240.9  441    13.49   896  221  36.61  NO    56->57C, 120 W avg
+up_nodot_spec  freewrite             80.7  292    22.56    96    3  13.84  NO    56->60C, 164 W avg

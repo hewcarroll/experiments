@@ -1,0 +1,10 @@
+{"label": "gpufan-2026-11-04", "i": 0, "start": 1793836159.3, "wall_s": 26.35, "prompt_n": 1719, "pp_tok_s": 236.1, "gen_n": 512, "tg_tok_s": 26.98}
+{"label": "gpufan-2026-11-04", "i": 1, "start": 1793836185.6, "wall_s": 26.14, "prompt_n": 1719, "pp_tok_s": 241.0, "gen_n": 512, "tg_tok_s": 26.96}
+{"label": "gpufan-2026-11-04", "i": 2, "start": 1793836211.8, "wall_s": 26.13, "prompt_n": 1719, "pp_tok_s": 241.2, "gen_n": 512, "tg_tok_s": 26.96}
+{"label": "gpufan-2026-11-04", "i": 3, "start": 1793836237.9, "wall_s": 26.14, "prompt_n": 1719, "pp_tok_s": 241.0, "gen_n": 512, "tg_tok_s": 26.95}
+{"label": "gpufan-2026-11-04", "i": 4, "start": 1793836264.0, "wall_s": 26.46, "prompt_n": 1719, "pp_tok_s": 241.0, "gen_n": 512, "tg_tok_s": 26.97}
+{"label": "gpufan-2026-11-04", "i": 5, "start": 1793836290.5, "wall_s": 26.14, "prompt_n": 1719, "pp_tok_s": 240.9, "gen_n": 512, "tg_tok_s": 26.95}
+{"label": "gpufan-2026-11-04", "i": 6, "start": 1793836316.6, "wall_s": 26.14, "prompt_n": 1719, "pp_tok_s": 240.8, "gen_n": 512, "tg_tok_s": 26.96}
+{"label": "gpufan-2026-11-04", "i": 7, "start": 1793836342.8, "wall_s": 26.13, "prompt_n": 1719, "pp_tok_s": 240.9, "gen_n": 512, "tg_tok_s": 26.96}
+{"label": "gpufan-2026-11-04", "i": 8, "start": 1793836368.9, "wall_s": 26.15, "prompt_n": 1719, "pp_tok_s": 240.5, "gen_n": 512, "tg_tok_s": 26.96}
+{"label": "gpufan-2026-11-04", "i": 9, "start": 1793836395.0, "wall_s": 26.15, "prompt_n": 1719, "pp_tok_s": 240.3, "gen_n": 512, "tg_tok_s": 26.96}

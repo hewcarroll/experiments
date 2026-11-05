@@ -1,0 +1,450 @@
+2026-11-04T19:15:17-05:00 kala llama-server[2174]: 400780.31.880.813 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 36987078596
+2026-11-04T19:15:17-05:00 kala llama-server[2174]: 400780.31.880.815 I srv  get_availabl: updating prompt cache
+2026-11-04T19:15:17-05:00 kala llama-server[2174]: 400780.31.880.830 W srv   prompt_save:  - saving prompt with length 43, total state size = 8.064 MiB (draft: 0.000 MiB)
+2026-11-04T19:15:17-05:00 kala llama-server[2174]: 400780.31.884.623 I srv          load:  - looking for better prompt, base f_keep = 0.000, sim = 0.000
+2026-11-04T19:15:17-05:00 kala llama-server[2174]: 400780.31.884.627 I srv          load:  - found better prompt with f_keep = 0.771, sim = 1.000
+2026-11-04T19:15:17-05:00 kala llama-server[2174]: 400780.31.956.790 I srv        update:  - cache state: 1 prompts, 8.064 MiB (limits: 8192.000 MiB, 8192 tokens, 43681 est)
+2026-11-04T19:15:17-05:00 kala llama-server[2174]: 400780.31.956.792 I srv        update:    - prompt 0x7d757800aa10:      43 tokens, checkpoints:  0,     8.064 MiB
+2026-11-04T19:15:17-05:00 kala llama-server[2174]: 400780.31.956.793 I srv  get_availabl: prompt cache update took 75.98 ms
+2026-11-04T19:15:17-05:00 kala llama-server[2174]: 400780.31.956.814 I slot launch_slot_: id  0 | task 19698 | processing task, is_child = 0
+2026-11-04T19:15:28-05:00 kala llama-server[2174]: 400780.42.593.638 I slot print_timing: id  0 | task 19698 | n_decoded =    100, tg =  27.46 t/s
+2026-11-04T19:15:31-05:00 kala llama-server[2174]: 400780.45.599.570 I slot print_timing: id  0 | task 19698 | n_decoded =    181, tg =  27.23 t/s
+2026-11-04T19:15:34-05:00 kala llama-server[2174]: 400780.48.610.596 I slot print_timing: id  0 | task 19698 | n_decoded =    262, tg =  27.13 t/s
+2026-11-04T19:15:37-05:00 kala llama-server[2174]: 400780.51.631.626 I slot print_timing: id  0 | task 19698 | n_decoded =    343, tg =  27.05 t/s
+2026-11-04T19:15:40-05:00 kala llama-server[2174]: 400780.54.657.617 I slot print_timing: id  0 | task 19698 | n_decoded =    424, tg =  27.00 t/s
+2026-11-04T19:15:43-05:00 kala llama-server[2174]: 400780.57.682.264 I slot print_timing: id  0 | task 19698 | n_decoded =    505, tg =  26.96 t/s
+2026-11-04T19:15:43-05:00 kala llama-server[2174]: 400780.57.942.947 I slot print_timing: id  0 | task 19698 | prompt eval time =    6994.80 ms /  1719 tokens (    4.07 ms per token,   245.75 tokens per second)
+2026-11-04T19:15:43-05:00 kala llama-server[2174]: 400780.57.942.972 I slot print_timing: id  0 | task 19698 |        eval time =   18991.30 ms /   512 tokens (   37.09 ms per token,    26.96 tokens per second)
+2026-11-04T19:15:43-05:00 kala llama-server[2174]: 400780.57.942.975 I slot print_timing: id  0 | task 19698 |       total time =   25986.10 ms /  2231 tokens
+2026-11-04T19:15:43-05:00 kala llama-server[2174]: 400780.57.942.977 I slot print_timing: id  0 | task 19698 |    graphs reused =      19915
+2026-11-04T19:15:43-05:00 kala llama-server[2174]: 400780.57.943.152 I slot      release: id  0 | task 19698 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:15:43-05:00 kala llama-server[2174]: 400780.57.943.181 I srv  update_slots: all slots are idle
+2026-11-04T19:15:43-05:00 kala llama-server[2174]: 400780.57.958.596 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:15:43-05:00 kala llama-server[2174]: 400780.57.958.658 I slot launch_slot_: id  0 | task 20212 | processing task, is_child = 0
+2026-11-04T19:15:54-05:00 kala llama-server[2174]: 400781.08.493.362 I slot print_timing: id  0 | task 20212 | n_decoded =    100, tg =  27.42 t/s
+2026-11-04T19:15:57-05:00 kala llama-server[2174]: 400781.11.501.156 I slot print_timing: id  0 | task 20212 | n_decoded =    181, tg =  27.20 t/s
+2026-11-04T19:16:00-05:00 kala llama-server[2174]: 400781.14.509.311 I slot print_timing: id  0 | task 20212 | n_decoded =    262, tg =  27.11 t/s
+2026-11-04T19:16:03-05:00 kala llama-server[2174]: 400781.17.522.609 I slot print_timing: id  0 | task 20212 | n_decoded =    343, tg =  27.06 t/s
+2026-11-04T19:16:06-05:00 kala llama-server[2174]: 400781.20.548.161 I slot print_timing: id  0 | task 20212 | n_decoded =    424, tg =  27.00 t/s
+2026-11-04T19:16:09-05:00 kala llama-server[2174]: 400781.23.570.223 I slot print_timing: id  0 | task 20212 | n_decoded =    505, tg =  26.97 t/s
+2026-11-04T19:16:09-05:00 kala llama-server[2174]: 400781.23.832.272 I slot print_timing: id  0 | task 20212 | prompt eval time =    6887.21 ms /  1719 tokens (    4.01 ms per token,   249.59 tokens per second)
+2026-11-04T19:16:09-05:00 kala llama-server[2174]: 400781.23.832.287 I slot print_timing: id  0 | task 20212 |        eval time =   18986.37 ms /   512 tokens (   37.08 ms per token,    26.97 tokens per second)
+2026-11-04T19:16:09-05:00 kala llama-server[2174]: 400781.23.832.289 I slot print_timing: id  0 | task 20212 |       total time =   25873.58 ms /  2231 tokens
+2026-11-04T19:16:09-05:00 kala llama-server[2174]: 400781.23.832.291 I slot print_timing: id  0 | task 20212 |    graphs reused =      20423
+2026-11-04T19:16:09-05:00 kala llama-server[2174]: 400781.23.832.526 I slot      release: id  0 | task 20212 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:16:09-05:00 kala llama-server[2174]: 400781.23.832.565 I srv  update_slots: all slots are idle
+2026-11-04T19:16:09-05:00 kala llama-server[2174]: 400781.23.841.789 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:16:09-05:00 kala llama-server[2174]: 400781.23.841.818 I slot launch_slot_: id  0 | task 20726 | processing task, is_child = 0
+2026-11-04T19:16:20-05:00 kala llama-server[2174]: 400781.34.385.469 I slot print_timing: id  0 | task 20726 | n_decoded =    100, tg =  27.43 t/s
+2026-11-04T19:16:23-05:00 kala llama-server[2174]: 400781.37.395.596 I slot print_timing: id  0 | task 20726 | n_decoded =    181, tg =  27.19 t/s
+2026-11-04T19:16:26-05:00 kala llama-server[2174]: 400781.40.403.308 I slot print_timing: id  0 | task 20726 | n_decoded =    262, tg =  27.11 t/s
+2026-11-04T19:16:29-05:00 kala llama-server[2174]: 400781.43.418.883 I slot print_timing: id  0 | task 20726 | n_decoded =    343, tg =  27.05 t/s
+2026-11-04T19:16:32-05:00 kala llama-server[2174]: 400781.46.439.218 I slot print_timing: id  0 | task 20726 | n_decoded =    424, tg =  27.01 t/s
+2026-11-04T19:16:35-05:00 kala llama-server[2174]: 400781.49.463.353 I slot print_timing: id  0 | task 20726 | n_decoded =    505, tg =  26.97 t/s
+2026-11-04T19:16:35-05:00 kala llama-server[2174]: 400781.49.725.364 I slot print_timing: id  0 | task 20726 | prompt eval time =    6898.09 ms /  1719 tokens (    4.01 ms per token,   249.20 tokens per second)
+2026-11-04T19:16:35-05:00 kala llama-server[2174]: 400781.49.725.379 I slot print_timing: id  0 | task 20726 |        eval time =   18985.43 ms /   512 tokens (   37.08 ms per token,    26.97 tokens per second)
+2026-11-04T19:16:35-05:00 kala llama-server[2174]: 400781.49.725.382 I slot print_timing: id  0 | task 20726 |       total time =   25883.52 ms /  2231 tokens
+2026-11-04T19:16:35-05:00 kala llama-server[2174]: 400781.49.725.384 I slot print_timing: id  0 | task 20726 |    graphs reused =      20931
+2026-11-04T19:16:35-05:00 kala llama-server[2174]: 400781.49.725.553 I slot      release: id  0 | task 20726 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:16:35-05:00 kala llama-server[2174]: 400781.49.725.585 I srv  update_slots: all slots are idle
+2026-11-04T19:16:35-05:00 kala llama-server[2174]: 400781.49.734.581 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:16:35-05:00 kala llama-server[2174]: 400781.49.734.595 I slot launch_slot_: id  0 | task 21240 | processing task, is_child = 0
+2026-11-04T19:16:46-05:00 kala llama-server[2174]: 400782.00.284.749 I slot print_timing: id  0 | task 21240 | n_decoded =    100, tg =  27.45 t/s
+2026-11-04T19:16:49-05:00 kala llama-server[2174]: 400782.03.292.699 I slot print_timing: id  0 | task 21240 | n_decoded =    181, tg =  27.21 t/s
+2026-11-04T19:16:52-05:00 kala llama-server[2174]: 400782.06.305.499 I slot print_timing: id  0 | task 21240 | n_decoded =    262, tg =  27.11 t/s
+2026-11-04T19:16:55-05:00 kala llama-server[2174]: 400782.09.320.192 I slot print_timing: id  0 | task 21240 | n_decoded =    343, tg =  27.05 t/s
+2026-11-04T19:16:58-05:00 kala llama-server[2174]: 400782.12.348.746 I slot print_timing: id  0 | task 21240 | n_decoded =    424, tg =  26.99 t/s
+2026-11-04T19:17:01-05:00 kala llama-server[2174]: 400782.15.373.585 I slot print_timing: id  0 | task 21240 | n_decoded =    505, tg =  26.96 t/s
+2026-11-04T19:17:01-05:00 kala llama-server[2174]: 400782.15.635.738 I slot print_timing: id  0 | task 21240 | prompt eval time =    6906.88 ms /  1719 tokens (    4.02 ms per token,   248.88 tokens per second)
+2026-11-04T19:17:01-05:00 kala llama-server[2174]: 400782.15.635.753 I slot print_timing: id  0 | task 21240 |        eval time =   18994.24 ms /   512 tokens (   37.10 ms per token,    26.96 tokens per second)
+2026-11-04T19:17:01-05:00 kala llama-server[2174]: 400782.15.635.756 I slot print_timing: id  0 | task 21240 |       total time =   25901.12 ms /  2231 tokens
+2026-11-04T19:17:01-05:00 kala llama-server[2174]: 400782.15.635.758 I slot print_timing: id  0 | task 21240 |    graphs reused =      21439
+2026-11-04T19:17:01-05:00 kala llama-server[2174]: 400782.15.635.927 I slot      release: id  0 | task 21240 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:17:01-05:00 kala llama-server[2174]: 400782.15.635.972 I srv  update_slots: all slots are idle
+2026-11-04T19:17:01-05:00 kala llama-server[2174]: 400782.15.644.972 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:17:01-05:00 kala llama-server[2174]: 400782.15.644.985 I slot launch_slot_: id  0 | task 21754 | processing task, is_child = 0
+2026-11-04T19:17:12-05:00 kala llama-server[2174]: 400782.26.199.805 I slot print_timing: id  0 | task 21754 | n_decoded =    100, tg =  27.43 t/s
+2026-11-04T19:17:15-05:00 kala llama-server[2174]: 400782.29.208.336 I slot print_timing: id  0 | task 21754 | n_decoded =    181, tg =  27.20 t/s
+2026-11-04T19:17:18-05:00 kala llama-server[2174]: 400782.32.216.928 I slot print_timing: id  0 | task 21754 | n_decoded =    262, tg =  27.11 t/s
+2026-11-04T19:17:21-05:00 kala llama-server[2174]: 400782.35.240.226 I slot print_timing: id  0 | task 21754 | n_decoded =    343, tg =  27.04 t/s
+2026-11-04T19:17:24-05:00 kala llama-server[2174]: 400782.38.264.268 I slot print_timing: id  0 | task 21754 | n_decoded =    424, tg =  26.99 t/s
+2026-11-04T19:17:27-05:00 kala llama-server[2174]: 400782.41.292.429 I slot print_timing: id  0 | task 21754 | n_decoded =    505, tg =  26.95 t/s
+2026-11-04T19:17:27-05:00 kala llama-server[2174]: 400782.41.554.242 I slot print_timing: id  0 | task 21754 | prompt eval time =    6908.78 ms /  1719 tokens (    4.02 ms per token,   248.81 tokens per second)
+2026-11-04T19:17:27-05:00 kala llama-server[2174]: 400782.41.554.257 I slot print_timing: id  0 | task 21754 |        eval time =   19000.45 ms /   512 tokens (   37.11 ms per token,    26.95 tokens per second)
+2026-11-04T19:17:27-05:00 kala llama-server[2174]: 400782.41.554.260 I slot print_timing: id  0 | task 21754 |       total time =   25909.23 ms /  2231 tokens
+2026-11-04T19:17:27-05:00 kala llama-server[2174]: 400782.41.554.262 I slot print_timing: id  0 | task 21754 |    graphs reused =      21947
+2026-11-04T19:17:27-05:00 kala llama-server[2174]: 400782.41.554.442 I slot      release: id  0 | task 21754 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:17:27-05:00 kala llama-server[2174]: 400782.41.554.476 I srv  update_slots: all slots are idle
+2026-11-04T19:17:27-05:00 kala llama-server[2174]: 400782.41.564.451 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:17:27-05:00 kala llama-server[2174]: 400782.41.564.464 I slot launch_slot_: id  0 | task 22268 | processing task, is_child = 0
+2026-11-04T19:17:38-05:00 kala llama-server[2174]: 400782.52.134.074 I slot print_timing: id  0 | task 22268 | n_decoded =    100, tg =  27.43 t/s
+2026-11-04T19:17:41-05:00 kala llama-server[2174]: 400782.55.135.579 I slot print_timing: id  0 | task 22268 | n_decoded =    181, tg =  27.23 t/s
+2026-11-04T19:17:44-05:00 kala llama-server[2174]: 400782.58.142.028 I slot print_timing: id  0 | task 22268 | n_decoded =    262, tg =  27.14 t/s
+2026-11-04T19:17:47-05:00 kala llama-server[2174]: 400783.01.155.138 I slot print_timing: id  0 | task 22268 | n_decoded =    343, tg =  27.08 t/s
+2026-11-04T19:17:50-05:00 kala llama-server[2174]: 400783.04.176.476 I slot print_timing: id  0 | task 22268 | n_decoded =    424, tg =  27.03 t/s
+2026-11-04T19:17:53-05:00 kala llama-server[2174]: 400783.07.198.795 I slot print_timing: id  0 | task 22268 | n_decoded =    505, tg =  26.99 t/s
+2026-11-04T19:17:53-05:00 kala llama-server[2174]: 400783.07.460.799 I slot print_timing: id  0 | task 22268 | prompt eval time =    6924.33 ms /  1719 tokens (    4.03 ms per token,   248.26 tokens per second)
+2026-11-04T19:17:53-05:00 kala llama-server[2174]: 400783.07.460.813 I slot print_timing: id  0 | task 22268 |        eval time =   18971.98 ms /   512 tokens (   37.05 ms per token,    26.99 tokens per second)
+2026-11-04T19:17:53-05:00 kala llama-server[2174]: 400783.07.460.816 I slot print_timing: id  0 | task 22268 |       total time =   25896.31 ms /  2231 tokens
+2026-11-04T19:17:53-05:00 kala llama-server[2174]: 400783.07.460.818 I slot print_timing: id  0 | task 22268 |    graphs reused =      22455
+2026-11-04T19:17:53-05:00 kala llama-server[2174]: 400783.07.460.996 I slot      release: id  0 | task 22268 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:17:53-05:00 kala llama-server[2174]: 400783.07.461.030 I srv  update_slots: all slots are idle
+2026-11-04T19:17:53-05:00 kala llama-server[2174]: 400783.07.470.035 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:17:53-05:00 kala llama-server[2174]: 400783.07.470.049 I slot launch_slot_: id  0 | task 22782 | processing task, is_child = 0
+2026-11-04T19:18:03-05:00 kala llama-server[2174]: 400783.18.047.493 I slot print_timing: id  0 | task 22782 | n_decoded =    100, tg =  27.48 t/s
+2026-11-04T19:18:06-05:00 kala llama-server[2174]: 400783.21.057.545 I slot print_timing: id  0 | task 22782 | n_decoded =    181, tg =  27.22 t/s
+2026-11-04T19:18:09-05:00 kala llama-server[2174]: 400783.24.065.086 I slot print_timing: id  0 | task 22782 | n_decoded =    262, tg =  27.13 t/s
+2026-11-04T19:18:12-05:00 kala llama-server[2174]: 400783.27.083.547 I slot print_timing: id  0 | task 22782 | n_decoded =    343, tg =  27.06 t/s
+2026-11-04T19:18:15-05:00 kala llama-server[2174]: 400783.30.103.086 I slot print_timing: id  0 | task 22782 | n_decoded =    424, tg =  27.02 t/s
+2026-11-04T19:18:19-05:00 kala llama-server[2174]: 400783.33.130.166 I slot print_timing: id  0 | task 22782 | n_decoded =    505, tg =  26.97 t/s
+2026-11-04T19:18:19-05:00 kala llama-server[2174]: 400783.33.392.058 I slot print_timing: id  0 | task 22782 | prompt eval time =    6938.34 ms /  1719 tokens (    4.04 ms per token,   247.75 tokens per second)
+2026-11-04T19:18:19-05:00 kala llama-server[2174]: 400783.33.392.071 I slot print_timing: id  0 | task 22782 |        eval time =   18983.65 ms /   512 tokens (   37.08 ms per token,    26.97 tokens per second)
+2026-11-04T19:18:19-05:00 kala llama-server[2174]: 400783.33.392.073 I slot print_timing: id  0 | task 22782 |       total time =   25921.99 ms /  2231 tokens
+2026-11-04T19:18:19-05:00 kala llama-server[2174]: 400783.33.392.075 I slot print_timing: id  0 | task 22782 |    graphs reused =      22963
+2026-11-04T19:18:19-05:00 kala llama-server[2174]: 400783.33.392.251 I slot      release: id  0 | task 22782 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:18:19-05:00 kala llama-server[2174]: 400783.33.392.282 I srv  update_slots: all slots are idle
+2026-11-04T19:18:19-05:00 kala llama-server[2174]: 400783.33.401.827 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:18:19-05:00 kala llama-server[2174]: 400783.33.401.840 I slot launch_slot_: id  0 | task 23296 | processing task, is_child = 0
+2026-11-04T19:18:29-05:00 kala llama-server[2174]: 400783.44.010.048 I slot print_timing: id  0 | task 23296 | n_decoded =    100, tg =  27.41 t/s
+2026-11-04T19:18:32-05:00 kala llama-server[2174]: 400783.47.018.623 I slot print_timing: id  0 | task 23296 | n_decoded =    181, tg =  27.19 t/s
+2026-11-04T19:18:35-05:00 kala llama-server[2174]: 400783.50.033.667 I slot print_timing: id  0 | task 23296 | n_decoded =    262, tg =  27.09 t/s
+2026-11-04T19:18:38-05:00 kala llama-server[2174]: 400783.53.047.305 I slot print_timing: id  0 | task 23296 | n_decoded =    343, tg =  27.04 t/s
+2026-11-04T19:18:41-05:00 kala llama-server[2174]: 400783.56.076.154 I slot print_timing: id  0 | task 23296 | n_decoded =    424, tg =  26.98 t/s
+2026-11-04T19:18:44-05:00 kala llama-server[2174]: 400783.59.097.079 I slot print_timing: id  0 | task 23296 | n_decoded =    505, tg =  26.96 t/s
+2026-11-04T19:18:45-05:00 kala llama-server[2174]: 400783.59.357.912 I slot print_timing: id  0 | task 23296 | prompt eval time =    6960.40 ms /  1719 tokens (    4.05 ms per token,   246.97 tokens per second)
+2026-11-04T19:18:45-05:00 kala llama-server[2174]: 400783.59.357.926 I slot print_timing: id  0 | task 23296 |        eval time =   18995.65 ms /   512 tokens (   37.10 ms per token,    26.95 tokens per second)
+2026-11-04T19:18:45-05:00 kala llama-server[2174]: 400783.59.357.928 I slot print_timing: id  0 | task 23296 |       total time =   25956.05 ms /  2231 tokens
+2026-11-04T19:18:45-05:00 kala llama-server[2174]: 400783.59.357.930 I slot print_timing: id  0 | task 23296 |    graphs reused =      23471
+2026-11-04T19:18:45-05:00 kala llama-server[2174]: 400783.59.358.099 I slot      release: id  0 | task 23296 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:18:45-05:00 kala llama-server[2174]: 400783.59.358.131 I srv  update_slots: all slots are idle
+2026-11-04T19:18:45-05:00 kala llama-server[2174]: 400783.59.372.182 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:18:45-05:00 kala llama-server[2174]: 400783.59.372.246 I slot launch_slot_: id  0 | task 23810 | processing task, is_child = 0
+2026-11-04T19:18:55-05:00 kala llama-server[2174]: 400784.09.996.527 I slot print_timing: id  0 | task 23810 | n_decoded =    100, tg =  27.44 t/s
+2026-11-04T19:18:58-05:00 kala llama-server[2174]: 400784.13.007.085 I slot print_timing: id  0 | task 23810 | n_decoded =    181, tg =  27.20 t/s
+2026-11-04T19:19:01-05:00 kala llama-server[2174]: 400784.16.017.480 I slot print_timing: id  0 | task 23810 | n_decoded =    262, tg =  27.11 t/s
+2026-11-04T19:19:04-05:00 kala llama-server[2174]: 400784.19.034.692 I slot print_timing: id  0 | task 23810 | n_decoded =    343, tg =  27.04 t/s
+2026-11-04T19:19:07-05:00 kala llama-server[2174]: 400784.22.057.542 I slot print_timing: id  0 | task 23810 | n_decoded =    424, tg =  27.00 t/s
+2026-11-04T19:19:10-05:00 kala llama-server[2174]: 400784.25.084.744 I slot print_timing: id  0 | task 23810 | n_decoded =    505, tg =  26.96 t/s
+2026-11-04T19:19:11-05:00 kala llama-server[2174]: 400784.25.346.020 I slot print_timing: id  0 | task 23810 | prompt eval time =    6979.39 ms /  1719 tokens (    4.06 ms per token,   246.30 tokens per second)
+2026-11-04T19:19:11-05:00 kala llama-server[2174]: 400784.25.346.023 I slot print_timing: id  0 | task 23810 |        eval time =   18994.37 ms /   512 tokens (   37.10 ms per token,    26.96 tokens per second)
+2026-11-04T19:19:11-05:00 kala llama-server[2174]: 400784.25.346.024 I slot print_timing: id  0 | task 23810 |       total time =   25973.76 ms /  2231 tokens
+2026-11-04T19:19:11-05:00 kala llama-server[2174]: 400784.25.346.025 I slot print_timing: id  0 | task 23810 |    graphs reused =      23979
+2026-11-04T19:19:11-05:00 kala llama-server[2174]: 400784.25.346.085 I slot      release: id  0 | task 23810 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:19:11-05:00 kala llama-server[2174]: 400784.25.346.098 I srv  update_slots: all slots are idle
+2026-11-04T19:19:11-05:00 kala llama-server[2174]: 400784.25.350.593 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:19:11-05:00 kala llama-server[2174]: 400784.25.350.654 I slot launch_slot_: id  0 | task 24324 | processing task, is_child = 0
+2026-11-04T19:19:21-05:00 kala llama-server[2174]: 400784.36.002.233 I slot print_timing: id  0 | task 24324 | n_decoded =    100, tg =  27.42 t/s
+2026-11-04T19:19:24-05:00 kala llama-server[2174]: 400784.39.011.227 I slot print_timing: id  0 | task 24324 | n_decoded =    181, tg =  27.19 t/s
+2026-11-04T19:19:27-05:00 kala llama-server[2174]: 400784.42.026.697 I slot print_timing: id  0 | task 24324 | n_decoded =    262, tg =  27.09 t/s
+2026-11-04T19:19:30-05:00 kala llama-server[2174]: 400784.45.037.211 I slot print_timing: id  0 | task 24324 | n_decoded =    343, tg =  27.05 t/s
+2026-11-04T19:19:33-05:00 kala llama-server[2174]: 400784.48.064.597 I slot print_timing: id  0 | task 24324 | n_decoded =    424, tg =  26.99 t/s
+2026-11-04T19:19:36-05:00 kala llama-server[2174]: 400784.51.085.199 I slot print_timing: id  0 | task 24324 | n_decoded =    505, tg =  26.96 t/s
+2026-11-04T19:19:37-05:00 kala llama-server[2174]: 400784.51.349.312 I slot print_timing: id  0 | task 24324 | prompt eval time =    7004.02 ms /  1719 tokens (    4.07 ms per token,   245.43 tokens per second)
+2026-11-04T19:19:37-05:00 kala llama-server[2174]: 400784.51.349.326 I slot print_timing: id  0 | task 24324 |        eval time =   18994.61 ms /   512 tokens (   37.10 ms per token,    26.96 tokens per second)
+2026-11-04T19:19:37-05:00 kala llama-server[2174]: 400784.51.349.329 I slot print_timing: id  0 | task 24324 |       total time =   25998.62 ms /  2231 tokens
+2026-11-04T19:19:37-05:00 kala llama-server[2174]: 400784.51.349.331 I slot print_timing: id  0 | task 24324 |    graphs reused =      24487
+2026-11-04T19:19:37-05:00 kala llama-server[2174]: 400784.51.349.500 I slot      release: id  0 | task 24324 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:19:37-05:00 kala llama-server[2174]: 400784.51.349.540 I srv  update_slots: all slots are idle
+2026-11-04T19:19:37-05:00 kala llama-server[2174]: 400784.51.358.596 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:19:37-05:00 kala llama-server[2174]: 400784.51.358.610 I slot launch_slot_: id  0 | task 24838 | processing task, is_child = 0
+2026-11-04T19:19:47-05:00 kala llama-server[2174]: 400785.02.018.624 I slot print_timing: id  0 | task 24838 | n_decoded =    100, tg =  27.44 t/s
+2026-11-04T19:19:50-05:00 kala llama-server[2174]: 400785.05.026.918 I slot print_timing: id  0 | task 24838 | n_decoded =    181, tg =  27.21 t/s
+2026-11-04T19:19:53-05:00 kala llama-server[2174]: 400785.08.036.628 I slot print_timing: id  0 | task 24838 | n_decoded =    262, tg =  27.12 t/s
+2026-11-04T19:19:56-05:00 kala llama-server[2174]: 400785.11.055.895 I slot print_timing: id  0 | task 24838 | n_decoded =    343, tg =  27.05 t/s
+2026-11-04T19:19:59-05:00 kala llama-server[2174]: 400785.14.078.207 I slot print_timing: id  0 | task 24838 | n_decoded =    424, tg =  27.00 t/s
+2026-11-04T19:20:02-05:00 kala llama-server[2174]: 400785.17.106.684 I slot print_timing: id  0 | task 24838 | n_decoded =    505, tg =  26.96 t/s
+2026-11-04T19:20:03-05:00 kala llama-server[2174]: 400785.17.370.378 I slot print_timing: id  0 | task 24838 | prompt eval time =    7016.15 ms /  1719 tokens (    4.08 ms per token,   245.01 tokens per second)
+2026-11-04T19:20:03-05:00 kala llama-server[2174]: 400785.17.370.390 I slot print_timing: id  0 | task 24838 |        eval time =   18995.59 ms /   512 tokens (   37.10 ms per token,    26.95 tokens per second)
+2026-11-04T19:20:03-05:00 kala llama-server[2174]: 400785.17.370.392 I slot print_timing: id  0 | task 24838 |       total time =   26011.74 ms /  2231 tokens
+2026-11-04T19:20:03-05:00 kala llama-server[2174]: 400785.17.370.394 I slot print_timing: id  0 | task 24838 |    graphs reused =      24995
+2026-11-04T19:20:03-05:00 kala llama-server[2174]: 400785.17.370.575 I slot      release: id  0 | task 24838 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:20:03-05:00 kala llama-server[2174]: 400785.17.370.600 I srv  update_slots: all slots are idle
+2026-11-04T19:20:03-05:00 kala llama-server[2174]: 400785.17.381.003 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:20:03-05:00 kala llama-server[2174]: 400785.17.381.036 I slot launch_slot_: id  0 | task 25352 | processing task, is_child = 0
+2026-11-04T19:20:13-05:00 kala llama-server[2174]: 400785.28.060.357 I slot print_timing: id  0 | task 25352 | n_decoded =    100, tg =  27.45 t/s
+2026-11-04T19:20:16-05:00 kala llama-server[2174]: 400785.31.070.991 I slot print_timing: id  0 | task 25352 | n_decoded =    181, tg =  27.20 t/s
+2026-11-04T19:20:19-05:00 kala llama-server[2174]: 400785.34.074.446 I slot print_timing: id  0 | task 25352 | n_decoded =    262, tg =  27.13 t/s
+2026-11-04T19:20:22-05:00 kala llama-server[2174]: 400785.37.089.215 I slot print_timing: id  0 | task 25352 | n_decoded =    343, tg =  27.07 t/s
+2026-11-04T19:20:25-05:00 kala llama-server[2174]: 400785.40.116.828 I slot print_timing: id  0 | task 25352 | n_decoded =    424, tg =  27.01 t/s
+2026-11-04T19:20:29-05:00 kala llama-server[2174]: 400785.43.143.289 I slot print_timing: id  0 | task 25352 | n_decoded =    505, tg =  26.97 t/s
+2026-11-04T19:20:29-05:00 kala llama-server[2174]: 400785.43.403.248 I slot print_timing: id  0 | task 25352 | prompt eval time =    7036.53 ms /  1719 tokens (    4.09 ms per token,   244.30 tokens per second)
+2026-11-04T19:20:29-05:00 kala llama-server[2174]: 400785.43.403.263 I slot print_timing: id  0 | task 25352 |        eval time =   18985.65 ms /   512 tokens (   37.08 ms per token,    26.97 tokens per second)
+2026-11-04T19:20:29-05:00 kala llama-server[2174]: 400785.43.403.265 I slot print_timing: id  0 | task 25352 |       total time =   26022.18 ms /  2231 tokens
+2026-11-04T19:20:29-05:00 kala llama-server[2174]: 400785.43.403.267 I slot print_timing: id  0 | task 25352 |    graphs reused =      25503
+2026-11-04T19:20:29-05:00 kala llama-server[2174]: 400785.43.403.443 I slot      release: id  0 | task 25352 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:20:29-05:00 kala llama-server[2174]: 400785.43.403.470 I srv  update_slots: all slots are idle
+2026-11-04T19:20:29-05:00 kala llama-server[2174]: 400785.43.415.339 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:20:29-05:00 kala llama-server[2174]: 400785.43.415.352 I slot launch_slot_: id  0 | task 25866 | processing task, is_child = 0
+2026-11-04T19:20:39-05:00 kala llama-server[2174]: 400785.54.103.749 I slot print_timing: id  0 | task 25866 | n_decoded =    100, tg =  27.45 t/s
+2026-11-04T19:20:42-05:00 kala llama-server[2174]: 400785.57.110.153 I slot print_timing: id  0 | task 25866 | n_decoded =    181, tg =  27.22 t/s
+2026-11-04T19:20:45-05:00 kala llama-server[2174]: 400786.00.126.832 I slot print_timing: id  0 | task 25866 | n_decoded =    262, tg =  27.11 t/s
+2026-11-04T19:20:49-05:00 kala llama-server[2174]: 400786.03.144.154 I slot print_timing: id  0 | task 25866 | n_decoded =    343, tg =  27.04 t/s
+2026-11-04T19:20:50-05:00 kala llama-server[2174]: 400786.05.111.007 I srv  params_from_: Chat format: peg-native
+2026-11-04T19:20:52-05:00 kala llama-server[2174]: 400786.06.168.527 I slot print_timing: id  0 | task 25866 | n_decoded =    424, tg =  26.99 t/s
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.191.235 I slot print_timing: id  0 | task 25866 | n_decoded =    505, tg =  26.96 t/s
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.449.542 I slot print_timing: id  0 | task 25866 | prompt eval time =    7045.95 ms /  1719 tokens (    4.10 ms per token,   243.97 tokens per second)
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.449.555 I slot print_timing: id  0 | task 25866 |        eval time =   18988.21 ms /   512 tokens (   37.09 ms per token,    26.96 tokens per second)
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.449.558 I slot print_timing: id  0 | task 25866 |       total time =   26034.16 ms /  2231 tokens
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.449.560 I slot print_timing: id  0 | task 25866 |    graphs reused =      26011
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.449.735 I slot      release: id  0 | task 25866 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.449.768 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 37591172783
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.449.769 I srv  get_availabl: updating prompt cache
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.450.018 W srv   prompt_save:  - saving prompt with length 2230, total state size = 418.152 MiB (draft: 0.000 MiB)
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.637.599 I srv          load:  - looking for better prompt, base f_keep = 0.000, sim = 0.000
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.637.605 I srv          load:  - found better prompt with f_keep = 0.977, sim = 1.000
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.639.213 I srv        update:  - cache state: 1 prompts, 418.152 MiB (limits: 8192.000 MiB, 8192 tokens, 43687 est)
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.639.216 I srv        update:    - prompt 0x7d764c161fa0:    2230 tokens, checkpoints:  0,   418.152 MiB
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.639.216 I srv  get_availabl: prompt cache update took 189.45 ms
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.639.270 I slot launch_slot_: id  0 | task 26264 | processing task, is_child = 0
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.639.281 W slot update_slots: id  0 | task 26264 | need to evaluate at least 1 token for each active slot (n_past = 42, task.n_tokens() = 42)
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.639.283 W slot update_slots: id  0 | task 26264 | n_past was set to 41
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.711.125 I slot print_timing: id  0 | task 26264 | prompt eval time =      36.50 ms /     1 tokens (   36.50 ms per token,    27.40 tokens per second)
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.711.138 I slot print_timing: id  0 | task 26264 |        eval time =      35.32 ms /     2 tokens (   17.66 ms per token,    56.63 tokens per second)
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.711.141 I slot print_timing: id  0 | task 26264 |       total time =      71.82 ms /     3 tokens
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.711.143 I slot print_timing: id  0 | task 26264 |    graphs reused =      26012
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.711.186 I slot      release: id  0 | task 26264 | stop processing: n_tokens = 43, truncated = 0
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.711.213 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 37591434231
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.711.214 I srv  get_availabl: updating prompt cache
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.711.258 W srv   prompt_save:  - saving prompt with length 43, total state size = 8.064 MiB (draft: 0.000 MiB)
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.717.303 I srv          load:  - looking for better prompt, base f_keep = 0.000, sim = 0.000
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.717.306 I srv          load:  - found better prompt with f_keep = 0.771, sim = 1.000
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.787.812 I srv        update:  - cache state: 1 prompts, 8.064 MiB (limits: 8192.000 MiB, 8192 tokens, 43681 est)
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.787.814 I srv        update:    - prompt 0x7d757800aa10:      43 tokens, checkpoints:  0,     8.064 MiB
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.787.815 I srv  get_availabl: prompt cache update took 76.60 ms
+2026-11-04T19:20:55-05:00 kala llama-server[2174]: 400786.09.787.832 I slot launch_slot_: id  0 | task 26381 | processing task, is_child = 0
+2026-11-04T19:21:06-05:00 kala llama-server[2174]: 400786.20.488.902 I slot print_timing: id  0 | task 26381 | n_decoded =    100, tg =  27.46 t/s
+2026-11-04T19:21:09-05:00 kala llama-server[2174]: 400786.23.494.520 I slot print_timing: id  0 | task 26381 | n_decoded =    181, tg =  27.23 t/s
+2026-11-04T19:21:12-05:00 kala llama-server[2174]: 400786.26.500.917 I slot print_timing: id  0 | task 26381 | n_decoded =    262, tg =  27.14 t/s
+2026-11-04T19:21:15-05:00 kala llama-server[2174]: 400786.29.519.511 I slot print_timing: id  0 | task 26381 | n_decoded =    343, tg =  27.07 t/s
+2026-11-04T19:21:18-05:00 kala llama-server[2174]: 400786.32.539.052 I slot print_timing: id  0 | task 26381 | n_decoded =    424, tg =  27.02 t/s
+2026-11-04T19:21:21-05:00 kala llama-server[2174]: 400786.35.569.248 I slot print_timing: id  0 | task 26381 | n_decoded =    505, tg =  26.97 t/s
+2026-11-04T19:21:21-05:00 kala llama-server[2174]: 400786.35.831.260 I slot print_timing: id  0 | task 26381 | prompt eval time =    7060.00 ms /  1719 tokens (    4.11 ms per token,   243.48 tokens per second)
+2026-11-04T19:21:21-05:00 kala llama-server[2174]: 400786.35.831.274 I slot print_timing: id  0 | task 26381 |        eval time =   18983.40 ms /   512 tokens (   37.08 ms per token,    26.97 tokens per second)
+2026-11-04T19:21:21-05:00 kala llama-server[2174]: 400786.35.831.277 I slot print_timing: id  0 | task 26381 |       total time =   26043.40 ms /  2231 tokens
+2026-11-04T19:21:21-05:00 kala llama-server[2174]: 400786.35.831.279 I slot print_timing: id  0 | task 26381 |    graphs reused =      26520
+2026-11-04T19:21:21-05:00 kala llama-server[2174]: 400786.35.831.460 I slot      release: id  0 | task 26381 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:21:21-05:00 kala llama-server[2174]: 400786.35.831.491 I srv  update_slots: all slots are idle
+2026-11-04T19:21:21-05:00 kala llama-server[2174]: 400786.35.842.690 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:21:21-05:00 kala llama-server[2174]: 400786.35.842.716 I slot launch_slot_: id  0 | task 26897 | processing task, is_child = 0
+2026-11-04T19:21:32-05:00 kala llama-server[2174]: 400786.46.561.213 I slot print_timing: id  0 | task 26897 | n_decoded =    100, tg =  27.42 t/s
+2026-11-04T19:21:35-05:00 kala llama-server[2174]: 400786.49.570.626 I slot print_timing: id  0 | task 26897 | n_decoded =    181, tg =  27.19 t/s
+2026-11-04T19:21:38-05:00 kala llama-server[2174]: 400786.52.582.277 I slot print_timing: id  0 | task 26897 | n_decoded =    262, tg =  27.10 t/s
+2026-11-04T19:21:41-05:00 kala llama-server[2174]: 400786.55.597.670 I slot print_timing: id  0 | task 26897 | n_decoded =    343, tg =  27.04 t/s
+2026-11-04T19:21:44-05:00 kala llama-server[2174]: 400786.58.624.803 I slot print_timing: id  0 | task 26897 | n_decoded =    424, tg =  26.99 t/s
+2026-11-04T19:21:47-05:00 kala llama-server[2174]: 400787.01.649.896 I slot print_timing: id  0 | task 26897 | n_decoded =    505, tg =  26.95 t/s
+2026-11-04T19:21:47-05:00 kala llama-server[2174]: 400787.01.911.799 I slot print_timing: id  0 | task 26897 | prompt eval time =    7071.01 ms /  1719 tokens (    4.11 ms per token,   243.11 tokens per second)
+2026-11-04T19:21:47-05:00 kala llama-server[2174]: 400787.01.911.814 I slot print_timing: id  0 | task 26897 |        eval time =   18998.05 ms /   512 tokens (   37.11 ms per token,    26.95 tokens per second)
+2026-11-04T19:21:47-05:00 kala llama-server[2174]: 400787.01.911.817 I slot print_timing: id  0 | task 26897 |       total time =   26069.05 ms /  2231 tokens
+2026-11-04T19:21:47-05:00 kala llama-server[2174]: 400787.01.911.819 I slot print_timing: id  0 | task 26897 |    graphs reused =      27028
+2026-11-04T19:21:47-05:00 kala llama-server[2174]: 400787.01.912.003 I slot      release: id  0 | task 26897 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:21:47-05:00 kala llama-server[2174]: 400787.01.912.036 I srv  update_slots: all slots are idle
+2026-11-04T19:21:47-05:00 kala llama-server[2174]: 400787.01.925.316 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:21:47-05:00 kala llama-server[2174]: 400787.01.925.353 I slot launch_slot_: id  0 | task 27411 | processing task, is_child = 0
+2026-11-04T19:21:58-05:00 kala llama-server[2174]: 400787.12.652.782 I slot print_timing: id  0 | task 27411 | n_decoded =    100, tg =  27.45 t/s
+2026-11-04T19:22:01-05:00 kala llama-server[2174]: 400787.15.660.806 I slot print_timing: id  0 | task 27411 | n_decoded =    181, tg =  27.21 t/s
+2026-11-04T19:22:04-05:00 kala llama-server[2174]: 400787.18.672.458 I slot print_timing: id  0 | task 27411 | n_decoded =    262, tg =  27.11 t/s
+2026-11-04T19:22:07-05:00 kala llama-server[2174]: 400787.21.691.147 I slot print_timing: id  0 | task 27411 | n_decoded =    343, tg =  27.05 t/s
+2026-11-04T19:22:10-05:00 kala llama-server[2174]: 400787.24.713.667 I slot print_timing: id  0 | task 27411 | n_decoded =    424, tg =  27.00 t/s
+2026-11-04T19:22:13-05:00 kala llama-server[2174]: 400787.27.742.526 I slot print_timing: id  0 | task 27411 | n_decoded =    505, tg =  26.96 t/s
+2026-11-04T19:22:13-05:00 kala llama-server[2174]: 400787.28.004.491 I slot print_timing: id  0 | task 27411 | prompt eval time =    7083.80 ms /  1719 tokens (    4.12 ms per token,   242.67 tokens per second)
+2026-11-04T19:22:13-05:00 kala llama-server[2174]: 400787.28.004.504 I slot print_timing: id  0 | task 27411 |        eval time =   18995.31 ms /   512 tokens (   37.10 ms per token,    26.95 tokens per second)
+2026-11-04T19:22:13-05:00 kala llama-server[2174]: 400787.28.004.506 I slot print_timing: id  0 | task 27411 |       total time =   26079.11 ms /  2231 tokens
+2026-11-04T19:22:13-05:00 kala llama-server[2174]: 400787.28.004.508 I slot print_timing: id  0 | task 27411 |    graphs reused =      27536
+2026-11-04T19:22:13-05:00 kala llama-server[2174]: 400787.28.004.684 I slot      release: id  0 | task 27411 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:22:13-05:00 kala llama-server[2174]: 400787.28.004.718 I srv  update_slots: all slots are idle
+2026-11-04T19:22:13-05:00 kala llama-server[2174]: 400787.28.015.761 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:22:13-05:00 kala llama-server[2174]: 400787.28.015.787 I slot launch_slot_: id  0 | task 27925 | processing task, is_child = 0
+2026-11-04T19:22:24-05:00 kala llama-server[2174]: 400787.38.746.033 I slot print_timing: id  0 | task 27925 | n_decoded =    100, tg =  27.44 t/s
+2026-11-04T19:22:27-05:00 kala llama-server[2174]: 400787.41.761.549 I slot print_timing: id  0 | task 27925 | n_decoded =    181, tg =  27.18 t/s
+2026-11-04T19:22:30-05:00 kala llama-server[2174]: 400787.44.767.143 I slot print_timing: id  0 | task 27925 | n_decoded =    262, tg =  27.11 t/s
+2026-11-04T19:22:33-05:00 kala llama-server[2174]: 400787.47.784.521 I slot print_timing: id  0 | task 27925 | n_decoded =    343, tg =  27.04 t/s
+2026-11-04T19:22:36-05:00 kala llama-server[2174]: 400787.50.813.273 I slot print_timing: id  0 | task 27925 | n_decoded =    424, tg =  26.99 t/s
+2026-11-04T19:22:39-05:00 kala llama-server[2174]: 400787.53.832.239 I slot print_timing: id  0 | task 27925 | n_decoded =    505, tg =  26.96 t/s
+2026-11-04T19:22:39-05:00 kala llama-server[2174]: 400787.54.092.872 I slot print_timing: id  0 | task 27925 | prompt eval time =    7085.24 ms /  1719 tokens (    4.12 ms per token,   242.62 tokens per second)
+2026-11-04T19:22:39-05:00 kala llama-server[2174]: 400787.54.092.886 I slot print_timing: id  0 | task 27925 |        eval time =   18991.81 ms /   512 tokens (   37.09 ms per token,    26.96 tokens per second)
+2026-11-04T19:22:39-05:00 kala llama-server[2174]: 400787.54.092.889 I slot print_timing: id  0 | task 27925 |       total time =   26077.05 ms /  2231 tokens
+2026-11-04T19:22:39-05:00 kala llama-server[2174]: 400787.54.092.891 I slot print_timing: id  0 | task 27925 |    graphs reused =      28044
+2026-11-04T19:22:39-05:00 kala llama-server[2174]: 400787.54.093.075 I slot      release: id  0 | task 27925 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:22:39-05:00 kala llama-server[2174]: 400787.54.093.103 I srv  update_slots: all slots are idle
+2026-11-04T19:22:39-05:00 kala llama-server[2174]: 400787.54.101.921 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:22:39-05:00 kala llama-server[2174]: 400787.54.101.934 I slot launch_slot_: id  0 | task 28439 | processing task, is_child = 0
+2026-11-04T19:22:50-05:00 kala llama-server[2174]: 400788.04.838.276 I slot print_timing: id  0 | task 28439 | n_decoded =    100, tg =  27.44 t/s
+2026-11-04T19:22:53-05:00 kala llama-server[2174]: 400788.07.839.809 I slot print_timing: id  0 | task 28439 | n_decoded =    181, tg =  27.23 t/s
+2026-11-04T19:22:56-05:00 kala llama-server[2174]: 400788.10.845.587 I slot print_timing: id  0 | task 28439 | n_decoded =    262, tg =  27.14 t/s
+2026-11-04T19:22:59-05:00 kala llama-server[2174]: 400788.13.860.810 I slot print_timing: id  0 | task 28439 | n_decoded =    343, tg =  27.08 t/s
+2026-11-04T19:23:02-05:00 kala llama-server[2174]: 400788.16.888.391 I slot print_timing: id  0 | task 28439 | n_decoded =    424, tg =  27.01 t/s
+2026-11-04T19:23:05-05:00 kala llama-server[2174]: 400788.19.915.781 I slot print_timing: id  0 | task 28439 | n_decoded =    505, tg =  26.97 t/s
+2026-11-04T19:23:06-05:00 kala llama-server[2174]: 400788.20.173.136 I slot print_timing: id  0 | task 28439 | prompt eval time =    7091.44 ms /  1719 tokens (    4.13 ms per token,   242.40 tokens per second)
+2026-11-04T19:23:06-05:00 kala llama-server[2174]: 400788.20.173.151 I slot print_timing: id  0 | task 28439 |        eval time =   18979.73 ms /   512 tokens (   37.07 ms per token,    26.98 tokens per second)
+2026-11-04T19:23:06-05:00 kala llama-server[2174]: 400788.20.173.154 I slot print_timing: id  0 | task 28439 |       total time =   26071.17 ms /  2231 tokens
+2026-11-04T19:23:06-05:00 kala llama-server[2174]: 400788.20.173.156 I slot print_timing: id  0 | task 28439 |    graphs reused =      28552
+2026-11-04T19:23:06-05:00 kala llama-server[2174]: 400788.20.173.348 I slot      release: id  0 | task 28439 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:23:06-05:00 kala llama-server[2174]: 400788.20.173.382 I srv  update_slots: all slots are idle
+2026-11-04T19:23:06-05:00 kala llama-server[2174]: 400788.20.187.940 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:23:06-05:00 kala llama-server[2174]: 400788.20.188.028 I slot launch_slot_: id  0 | task 28953 | processing task, is_child = 0
+2026-11-04T19:23:16-05:00 kala llama-server[2174]: 400788.30.935.272 I slot print_timing: id  0 | task 28953 | n_decoded =    100, tg =  27.45 t/s
+2026-11-04T19:23:19-05:00 kala llama-server[2174]: 400788.33.947.379 I slot print_timing: id  0 | task 28953 | n_decoded =    181, tg =  27.20 t/s
+2026-11-04T19:23:22-05:00 kala llama-server[2174]: 400788.36.958.086 I slot print_timing: id  0 | task 28953 | n_decoded =    262, tg =  27.11 t/s
+2026-11-04T19:23:25-05:00 kala llama-server[2174]: 400788.39.977.620 I slot print_timing: id  0 | task 28953 | n_decoded =    343, tg =  27.04 t/s
+2026-11-04T19:23:28-05:00 kala llama-server[2174]: 400788.42.997.209 I slot print_timing: id  0 | task 28953 | n_decoded =    424, tg =  27.00 t/s
+2026-11-04T19:23:31-05:00 kala llama-server[2174]: 400788.46.025.026 I slot print_timing: id  0 | task 28953 | n_decoded =    505, tg =  26.96 t/s
+2026-11-04T19:23:32-05:00 kala llama-server[2174]: 400788.46.287.145 I slot print_timing: id  0 | task 28953 | prompt eval time =    7104.52 ms /  1719 tokens (    4.13 ms per token,   241.96 tokens per second)
+2026-11-04T19:23:32-05:00 kala llama-server[2174]: 400788.46.287.157 I slot print_timing: id  0 | task 28953 |        eval time =   18994.57 ms /   512 tokens (   37.10 ms per token,    26.96 tokens per second)
+2026-11-04T19:23:32-05:00 kala llama-server[2174]: 400788.46.287.159 I slot print_timing: id  0 | task 28953 |       total time =   26099.08 ms /  2231 tokens
+2026-11-04T19:23:32-05:00 kala llama-server[2174]: 400788.46.287.161 I slot print_timing: id  0 | task 28953 |    graphs reused =      29060
+2026-11-04T19:23:32-05:00 kala llama-server[2174]: 400788.46.287.330 I slot      release: id  0 | task 28953 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:23:32-05:00 kala llama-server[2174]: 400788.46.287.361 I srv  update_slots: all slots are idle
+2026-11-04T19:23:32-05:00 kala llama-server[2174]: 400788.46.297.130 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:23:32-05:00 kala llama-server[2174]: 400788.46.297.159 I slot launch_slot_: id  0 | task 29467 | processing task, is_child = 0
+2026-11-04T19:23:42-05:00 kala llama-server[2174]: 400788.57.036.523 I slot print_timing: id  0 | task 29467 | n_decoded =    100, tg =  27.47 t/s
+2026-11-04T19:23:45-05:00 kala llama-server[2174]: 400789.00.042.484 I slot print_timing: id  0 | task 29467 | n_decoded =    181, tg =  27.23 t/s
+2026-11-04T19:23:48-05:00 kala llama-server[2174]: 400789.03.049.874 I slot print_timing: id  0 | task 29467 | n_decoded =    262, tg =  27.14 t/s
+2026-11-04T19:23:51-05:00 kala llama-server[2174]: 400789.06.061.643 I slot print_timing: id  0 | task 29467 | n_decoded =    343, tg =  27.08 t/s
+2026-11-04T19:23:54-05:00 kala llama-server[2174]: 400789.09.086.928 I slot print_timing: id  0 | task 29467 | n_decoded =    424, tg =  27.02 t/s
+2026-11-04T19:23:57-05:00 kala llama-server[2174]: 400789.12.107.090 I slot print_timing: id  0 | task 29467 | n_decoded =    505, tg =  26.99 t/s
+2026-11-04T19:23:58-05:00 kala llama-server[2174]: 400789.12.369.146 I slot print_timing: id  0 | task 29467 | prompt eval time =    7099.10 ms /  1719 tokens (    4.13 ms per token,   242.14 tokens per second)
+2026-11-04T19:23:58-05:00 kala llama-server[2174]: 400789.12.369.160 I slot print_timing: id  0 | task 29467 |        eval time =   18972.86 ms /   512 tokens (   37.06 ms per token,    26.99 tokens per second)
+2026-11-04T19:23:58-05:00 kala llama-server[2174]: 400789.12.369.162 I slot print_timing: id  0 | task 29467 |       total time =   26071.96 ms /  2231 tokens
+2026-11-04T19:23:58-05:00 kala llama-server[2174]: 400789.12.369.165 I slot print_timing: id  0 | task 29467 |    graphs reused =      29568
+2026-11-04T19:23:58-05:00 kala llama-server[2174]: 400789.12.369.346 I slot      release: id  0 | task 29467 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:23:58-05:00 kala llama-server[2174]: 400789.12.369.379 I srv  update_slots: all slots are idle
+2026-11-04T19:23:58-05:00 kala llama-server[2174]: 400789.12.378.741 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:23:58-05:00 kala llama-server[2174]: 400789.12.378.754 I slot launch_slot_: id  0 | task 29981 | processing task, is_child = 0
+2026-11-04T19:24:09-05:00 kala llama-server[2174]: 400789.23.129.064 I slot print_timing: id  0 | task 29981 | n_decoded =    100, tg =  27.44 t/s
+2026-11-04T19:24:12-05:00 kala llama-server[2174]: 400789.26.135.746 I slot print_timing: id  0 | task 29981 | n_decoded =    181, tg =  27.22 t/s
+2026-11-04T19:24:15-05:00 kala llama-server[2174]: 400789.29.142.876 I slot print_timing: id  0 | task 29981 | n_decoded =    262, tg =  27.13 t/s
+2026-11-04T19:24:18-05:00 kala llama-server[2174]: 400789.32.161.159 I slot print_timing: id  0 | task 29981 | n_decoded =    343, tg =  27.06 t/s
+2026-11-04T19:24:21-05:00 kala llama-server[2174]: 400789.35.184.109 I slot print_timing: id  0 | task 29981 | n_decoded =    424, tg =  27.01 t/s
+2026-11-04T19:24:24-05:00 kala llama-server[2174]: 400789.38.208.258 I slot print_timing: id  0 | task 29981 | n_decoded =    505, tg =  26.97 t/s
+2026-11-04T19:24:24-05:00 kala llama-server[2174]: 400789.38.469.371 I slot print_timing: id  0 | task 29981 | prompt eval time =    7106.22 ms /  1719 tokens (    4.13 ms per token,   241.90 tokens per second)
+2026-11-04T19:24:24-05:00 kala llama-server[2174]: 400789.38.469.387 I slot print_timing: id  0 | task 29981 |        eval time =   18984.37 ms /   512 tokens (   37.08 ms per token,    26.97 tokens per second)
+2026-11-04T19:24:24-05:00 kala llama-server[2174]: 400789.38.469.389 I slot print_timing: id  0 | task 29981 |       total time =   26090.59 ms /  2231 tokens
+2026-11-04T19:24:24-05:00 kala llama-server[2174]: 400789.38.469.391 I slot print_timing: id  0 | task 29981 |    graphs reused =      30076
+2026-11-04T19:24:24-05:00 kala llama-server[2174]: 400789.38.469.574 I slot      release: id  0 | task 29981 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:24:24-05:00 kala llama-server[2174]: 400789.38.469.608 I srv  update_slots: all slots are idle
+2026-11-04T19:24:24-05:00 kala llama-server[2174]: 400789.38.481.207 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:24:24-05:00 kala llama-server[2174]: 400789.38.481.242 I slot launch_slot_: id  0 | task 30495 | processing task, is_child = 0
+2026-11-04T19:24:35-05:00 kala llama-server[2174]: 400789.49.237.859 I slot print_timing: id  0 | task 30495 | n_decoded =    100, tg =  27.42 t/s
+2026-11-04T19:24:38-05:00 kala llama-server[2174]: 400789.52.246.599 I slot print_timing: id  0 | task 30495 | n_decoded =    181, tg =  27.20 t/s
+2026-11-04T19:24:41-05:00 kala llama-server[2174]: 400789.55.255.001 I slot print_timing: id  0 | task 30495 | n_decoded =    262, tg =  27.11 t/s
+2026-11-04T19:24:44-05:00 kala llama-server[2174]: 400789.58.264.750 I slot print_timing: id  0 | task 30495 | n_decoded =    343, tg =  27.06 t/s
+2026-11-04T19:24:47-05:00 kala llama-server[2174]: 400790.01.294.343 I slot print_timing: id  0 | task 30495 | n_decoded =    424, tg =  27.00 t/s
+2026-11-04T19:24:50-05:00 kala llama-server[2174]: 400790.04.315.318 I slot print_timing: id  0 | task 30495 | n_decoded =    505, tg =  26.97 t/s
+2026-11-04T19:24:50-05:00 kala llama-server[2174]: 400790.04.577.357 I slot print_timing: id  0 | task 30495 | prompt eval time =    7109.99 ms /  1719 tokens (    4.14 ms per token,   241.77 tokens per second)
+2026-11-04T19:24:50-05:00 kala llama-server[2174]: 400790.04.577.371 I slot print_timing: id  0 | task 30495 |        eval time =   18986.10 ms /   512 tokens (   37.08 ms per token,    26.97 tokens per second)
+2026-11-04T19:24:50-05:00 kala llama-server[2174]: 400790.04.577.373 I slot print_timing: id  0 | task 30495 |       total time =   26096.09 ms /  2231 tokens
+2026-11-04T19:24:50-05:00 kala llama-server[2174]: 400790.04.577.375 I slot print_timing: id  0 | task 30495 |    graphs reused =      30584
+2026-11-04T19:24:50-05:00 kala llama-server[2174]: 400790.04.577.526 I slot      release: id  0 | task 30495 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:24:50-05:00 kala llama-server[2174]: 400790.04.577.555 I srv  update_slots: all slots are idle
+2026-11-04T19:24:50-05:00 kala llama-server[2174]: 400790.04.586.729 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:24:50-05:00 kala llama-server[2174]: 400790.04.586.742 I slot launch_slot_: id  0 | task 31009 | processing task, is_child = 0
+2026-11-04T19:25:01-05:00 kala llama-server[2174]: 400790.15.337.500 I slot print_timing: id  0 | task 31009 | n_decoded =    100, tg =  27.45 t/s
+2026-11-04T19:25:04-05:00 kala llama-server[2174]: 400790.18.341.064 I slot print_timing: id  0 | task 31009 | n_decoded =    181, tg =  27.23 t/s
+2026-11-04T19:25:07-05:00 kala llama-server[2174]: 400790.21.350.916 I slot print_timing: id  0 | task 31009 | n_decoded =    262, tg =  27.13 t/s
+2026-11-04T19:25:10-05:00 kala llama-server[2174]: 400790.24.369.373 I slot print_timing: id  0 | task 31009 | n_decoded =    343, tg =  27.06 t/s
+2026-11-04T19:25:13-05:00 kala llama-server[2174]: 400790.27.384.837 I slot print_timing: id  0 | task 31009 | n_decoded =    424, tg =  27.02 t/s
+2026-11-04T19:25:16-05:00 kala llama-server[2174]: 400790.30.403.925 I slot print_timing: id  0 | task 31009 | n_decoded =    505, tg =  26.99 t/s
+2026-11-04T19:25:16-05:00 kala llama-server[2174]: 400790.30.662.342 I slot print_timing: id  0 | task 31009 | prompt eval time =    7108.00 ms /  1719 tokens (    4.13 ms per token,   241.84 tokens per second)
+2026-11-04T19:25:16-05:00 kala llama-server[2174]: 400790.30.662.345 I slot print_timing: id  0 | task 31009 |        eval time =   18967.59 ms /   512 tokens (   37.05 ms per token,    26.99 tokens per second)
+2026-11-04T19:25:16-05:00 kala llama-server[2174]: 400790.30.662.345 I slot print_timing: id  0 | task 31009 |       total time =   26075.59 ms /  2231 tokens
+2026-11-04T19:25:16-05:00 kala llama-server[2174]: 400790.30.662.346 I slot print_timing: id  0 | task 31009 |    graphs reused =      31092
+2026-11-04T19:25:16-05:00 kala llama-server[2174]: 400790.30.662.382 I slot      release: id  0 | task 31009 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:25:16-05:00 kala llama-server[2174]: 400790.30.662.392 I srv  update_slots: all slots are idle
+2026-11-04T19:25:16-05:00 kala llama-server[2174]: 400790.30.665.388 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:25:16-05:00 kala llama-server[2174]: 400790.30.665.404 I slot launch_slot_: id  0 | task 31523 | processing task, is_child = 0
+2026-11-04T19:25:27-05:00 kala llama-server[2174]: 400790.41.411.069 I slot print_timing: id  0 | task 31523 | n_decoded =    100, tg =  27.47 t/s
+2026-11-04T19:25:30-05:00 kala llama-server[2174]: 400790.44.416.268 I slot print_timing: id  0 | task 31523 | n_decoded =    181, tg =  27.24 t/s
+2026-11-04T19:25:33-05:00 kala llama-server[2174]: 400790.47.424.930 I slot print_timing: id  0 | task 31523 | n_decoded =    262, tg =  27.14 t/s
+2026-11-04T19:25:36-05:00 kala llama-server[2174]: 400790.50.441.936 I slot print_timing: id  0 | task 31523 | n_decoded =    343, tg =  27.07 t/s
+2026-11-04T19:25:39-05:00 kala llama-server[2174]: 400790.53.467.550 I slot print_timing: id  0 | task 31523 | n_decoded =    424, tg =  27.01 t/s
+2026-11-04T19:25:42-05:00 kala llama-server[2174]: 400790.56.486.115 I slot print_timing: id  0 | task 31523 | n_decoded =    505, tg =  26.98 t/s
+2026-11-04T19:25:42-05:00 kala llama-server[2174]: 400790.56.746.081 I slot print_timing: id  0 | task 31523 | prompt eval time =    7105.91 ms /  1719 tokens (    4.13 ms per token,   241.91 tokens per second)
+2026-11-04T19:25:42-05:00 kala llama-server[2174]: 400790.56.746.095 I slot print_timing: id  0 | task 31523 |        eval time =   18974.74 ms /   512 tokens (   37.06 ms per token,    26.98 tokens per second)
+2026-11-04T19:25:42-05:00 kala llama-server[2174]: 400790.56.746.097 I slot print_timing: id  0 | task 31523 |       total time =   26080.65 ms /  2231 tokens
+2026-11-04T19:25:42-05:00 kala llama-server[2174]: 400790.56.746.099 I slot print_timing: id  0 | task 31523 |    graphs reused =      31600
+2026-11-04T19:25:42-05:00 kala llama-server[2174]: 400790.56.746.266 I slot      release: id  0 | task 31523 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:25:42-05:00 kala llama-server[2174]: 400790.56.746.311 I srv  update_slots: all slots are idle
+2026-11-04T19:25:42-05:00 kala llama-server[2174]: 400790.56.755.063 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:25:42-05:00 kala llama-server[2174]: 400790.56.755.077 I slot launch_slot_: id  0 | task 32037 | processing task, is_child = 0
+2026-11-04T19:25:53-05:00 kala llama-server[2174]: 400791.07.518.140 I slot print_timing: id  0 | task 32037 | n_decoded =    100, tg =  27.41 t/s
+2026-11-04T19:25:56-05:00 kala llama-server[2174]: 400791.10.524.573 I slot print_timing: id  0 | task 32037 | n_decoded =    181, tg =  27.20 t/s
+2026-11-04T19:25:59-05:00 kala llama-server[2174]: 400791.13.535.073 I slot print_timing: id  0 | task 32037 | n_decoded =    262, tg =  27.11 t/s
+2026-11-04T19:26:02-05:00 kala llama-server[2174]: 400791.16.548.642 I slot print_timing: id  0 | task 32037 | n_decoded =    343, tg =  27.05 t/s
+2026-11-04T19:26:05-05:00 kala llama-server[2174]: 400791.19.575.717 I slot print_timing: id  0 | task 32037 | n_decoded =    424, tg =  27.00 t/s
+2026-11-04T19:26:08-05:00 kala llama-server[2174]: 400791.22.596.945 I slot print_timing: id  0 | task 32037 | n_decoded =    505, tg =  26.97 t/s
+2026-11-04T19:26:08-05:00 kala llama-server[2174]: 400791.22.858.393 I slot print_timing: id  0 | task 32037 | prompt eval time =    7114.74 ms /  1719 tokens (    4.14 ms per token,   241.61 tokens per second)
+2026-11-04T19:26:08-05:00 kala llama-server[2174]: 400791.22.858.408 I slot print_timing: id  0 | task 32037 |        eval time =   18988.55 ms /   512 tokens (   37.09 ms per token,    26.96 tokens per second)
+2026-11-04T19:26:08-05:00 kala llama-server[2174]: 400791.22.858.411 I slot print_timing: id  0 | task 32037 |       total time =   26103.29 ms /  2231 tokens
+2026-11-04T19:26:08-05:00 kala llama-server[2174]: 400791.22.858.413 I slot print_timing: id  0 | task 32037 |    graphs reused =      32108
+2026-11-04T19:26:08-05:00 kala llama-server[2174]: 400791.22.858.586 I slot      release: id  0 | task 32037 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:26:08-05:00 kala llama-server[2174]: 400791.22.858.612 I srv  update_slots: all slots are idle
+2026-11-04T19:26:08-05:00 kala llama-server[2174]: 400791.22.867.698 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:26:08-05:00 kala llama-server[2174]: 400791.22.867.711 I slot launch_slot_: id  0 | task 32551 | processing task, is_child = 0
+2026-11-04T19:26:19-05:00 kala llama-server[2174]: 400791.33.630.006 I slot print_timing: id  0 | task 32551 | n_decoded =    100, tg =  27.45 t/s
+2026-11-04T19:26:22-05:00 kala llama-server[2174]: 400791.36.640.764 I slot print_timing: id  0 | task 32551 | n_decoded =    181, tg =  27.20 t/s
+2026-11-04T19:26:25-05:00 kala llama-server[2174]: 400791.39.644.026 I slot print_timing: id  0 | task 32551 | n_decoded =    262, tg =  27.13 t/s
+2026-11-04T19:26:28-05:00 kala llama-server[2174]: 400791.42.666.794 I slot print_timing: id  0 | task 32551 | n_decoded =    343, tg =  27.05 t/s
+2026-11-04T19:26:31-05:00 kala llama-server[2174]: 400791.45.688.681 I slot print_timing: id  0 | task 32551 | n_decoded =    424, tg =  27.00 t/s
+2026-11-04T19:26:34-05:00 kala llama-server[2174]: 400791.48.714.799 I slot print_timing: id  0 | task 32551 | n_decoded =    505, tg =  26.97 t/s
+2026-11-04T19:26:34-05:00 kala llama-server[2174]: 400791.48.976.814 I slot print_timing: id  0 | task 32551 | prompt eval time =    7119.72 ms /  1719 tokens (    4.14 ms per token,   241.44 tokens per second)
+2026-11-04T19:26:34-05:00 kala llama-server[2174]: 400791.48.976.828 I slot print_timing: id  0 | task 32551 |        eval time =   18989.36 ms /   512 tokens (   37.09 ms per token,    26.96 tokens per second)
+2026-11-04T19:26:34-05:00 kala llama-server[2174]: 400791.48.976.831 I slot print_timing: id  0 | task 32551 |       total time =   26109.08 ms /  2231 tokens
+2026-11-04T19:26:34-05:00 kala llama-server[2174]: 400791.48.976.833 I slot print_timing: id  0 | task 32551 |    graphs reused =      32616
+2026-11-04T19:26:34-05:00 kala llama-server[2174]: 400791.48.977.015 I slot      release: id  0 | task 32551 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:26:34-05:00 kala llama-server[2174]: 400791.48.977.042 I srv  update_slots: all slots are idle
+2026-11-04T19:26:34-05:00 kala llama-server[2174]: 400791.48.986.484 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:26:34-05:00 kala llama-server[2174]: 400791.48.986.497 I slot launch_slot_: id  0 | task 33065 | processing task, is_child = 0
+2026-11-04T19:26:45-05:00 kala llama-server[2174]: 400791.59.740.327 I slot print_timing: id  0 | task 33065 | n_decoded =    100, tg =  27.48 t/s
+2026-11-04T19:26:48-05:00 kala llama-server[2174]: 400792.02.740.587 I slot print_timing: id  0 | task 33065 | n_decoded =    181, tg =  27.26 t/s
+2026-11-04T19:26:51-05:00 kala llama-server[2174]: 400792.05.753.590 I slot print_timing: id  0 | task 33065 | n_decoded =    262, tg =  27.14 t/s
+2026-11-04T19:26:54-05:00 kala llama-server[2174]: 400792.08.768.862 I slot print_timing: id  0 | task 33065 | n_decoded =    343, tg =  27.08 t/s
+2026-11-04T19:26:57-05:00 kala llama-server[2174]: 400792.11.794.738 I slot print_timing: id  0 | task 33065 | n_decoded =    424, tg =  27.02 t/s
+2026-11-04T19:27:00-05:00 kala llama-server[2174]: 400792.14.817.664 I slot print_timing: id  0 | task 33065 | n_decoded =    505, tg =  26.98 t/s
+2026-11-04T19:27:00-05:00 kala llama-server[2174]: 400792.15.079.164 I slot print_timing: id  0 | task 33065 | prompt eval time =    7114.88 ms /  1719 tokens (    4.14 ms per token,   241.61 tokens per second)
+2026-11-04T19:27:00-05:00 kala llama-server[2174]: 400792.15.079.177 I slot print_timing: id  0 | task 33065 |        eval time =   18977.76 ms /   512 tokens (   37.07 ms per token,    26.98 tokens per second)
+2026-11-04T19:27:00-05:00 kala llama-server[2174]: 400792.15.079.179 I slot print_timing: id  0 | task 33065 |       total time =   26092.64 ms /  2231 tokens
+2026-11-04T19:27:00-05:00 kala llama-server[2174]: 400792.15.079.181 I slot print_timing: id  0 | task 33065 |    graphs reused =      33124
+2026-11-04T19:27:00-05:00 kala llama-server[2174]: 400792.15.079.336 I slot      release: id  0 | task 33065 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:27:00-05:00 kala llama-server[2174]: 400792.15.079.366 I srv  update_slots: all slots are idle
+2026-11-04T19:27:00-05:00 kala llama-server[2174]: 400792.15.088.849 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:27:00-05:00 kala llama-server[2174]: 400792.15.088.863 I slot launch_slot_: id  0 | task 33579 | processing task, is_child = 0
+2026-11-04T19:27:11-05:00 kala llama-server[2174]: 400792.25.858.023 I slot print_timing: id  0 | task 33579 | n_decoded =    100, tg =  27.43 t/s
+2026-11-04T19:27:14-05:00 kala llama-server[2174]: 400792.28.864.475 I slot print_timing: id  0 | task 33579 | n_decoded =    181, tg =  27.21 t/s
+2026-11-04T19:27:17-05:00 kala llama-server[2174]: 400792.31.874.052 I slot print_timing: id  0 | task 33579 | n_decoded =    262, tg =  27.12 t/s
+2026-11-04T19:27:20-05:00 kala llama-server[2174]: 400792.34.894.124 I slot print_timing: id  0 | task 33579 | n_decoded =    343, tg =  27.05 t/s
+2026-11-04T19:27:23-05:00 kala llama-server[2174]: 400792.37.916.679 I slot print_timing: id  0 | task 33579 | n_decoded =    424, tg =  27.00 t/s
+2026-11-04T19:27:26-05:00 kala llama-server[2174]: 400792.40.941.059 I slot print_timing: id  0 | task 33579 | n_decoded =    505, tg =  26.96 t/s
+2026-11-04T19:27:27-05:00 kala llama-server[2174]: 400792.41.203.145 I slot print_timing: id  0 | task 33579 | prompt eval time =    7123.97 ms /  1719 tokens (    4.14 ms per token,   241.30 tokens per second)
+2026-11-04T19:27:27-05:00 kala llama-server[2174]: 400792.41.203.160 I slot print_timing: id  0 | task 33579 |        eval time =   18990.29 ms /   512 tokens (   37.09 ms per token,    26.96 tokens per second)
+2026-11-04T19:27:27-05:00 kala llama-server[2174]: 400792.41.203.162 I slot print_timing: id  0 | task 33579 |       total time =   26114.26 ms /  2231 tokens
+2026-11-04T19:27:27-05:00 kala llama-server[2174]: 400792.41.203.164 I slot print_timing: id  0 | task 33579 |    graphs reused =      33632
+2026-11-04T19:27:27-05:00 kala llama-server[2174]: 400792.41.203.328 I slot      release: id  0 | task 33579 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:27:27-05:00 kala llama-server[2174]: 400792.41.203.361 I srv  update_slots: all slots are idle
+2026-11-04T19:27:27-05:00 kala llama-server[2174]: 400792.41.215.456 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:27:27-05:00 kala llama-server[2174]: 400792.41.215.483 I slot launch_slot_: id  0 | task 34093 | processing task, is_child = 0
+2026-11-04T19:27:37-05:00 kala llama-server[2174]: 400792.51.983.561 I slot print_timing: id  0 | task 34093 | n_decoded =    100, tg =  27.45 t/s
+2026-11-04T19:27:40-05:00 kala llama-server[2174]: 400792.54.992.689 I slot print_timing: id  0 | task 34093 | n_decoded =    181, tg =  27.21 t/s
+2026-11-04T19:27:43-05:00 kala llama-server[2174]: 400792.58.000.588 I slot print_timing: id  0 | task 34093 | n_decoded =    262, tg =  27.12 t/s
+2026-11-04T19:27:46-05:00 kala llama-server[2174]: 400793.01.016.044 I slot print_timing: id  0 | task 34093 | n_decoded =    343, tg =  27.06 t/s
+2026-11-04T19:27:49-05:00 kala llama-server[2174]: 400793.04.039.241 I slot print_timing: id  0 | task 34093 | n_decoded =    424, tg =  27.01 t/s
+2026-11-04T19:27:52-05:00 kala llama-server[2174]: 400793.07.064.103 I slot print_timing: id  0 | task 34093 | n_decoded =    505, tg =  26.97 t/s
+2026-11-04T19:27:53-05:00 kala llama-server[2174]: 400793.07.326.078 I slot print_timing: id  0 | task 34093 | prompt eval time =    7125.42 ms /  1719 tokens (    4.15 ms per token,   241.25 tokens per second)
+2026-11-04T19:27:53-05:00 kala llama-server[2174]: 400793.07.326.093 I slot print_timing: id  0 | task 34093 |        eval time =   18985.14 ms /   512 tokens (   37.08 ms per token,    26.97 tokens per second)
+2026-11-04T19:27:53-05:00 kala llama-server[2174]: 400793.07.326.095 I slot print_timing: id  0 | task 34093 |       total time =   26110.57 ms /  2231 tokens
+2026-11-04T19:27:53-05:00 kala llama-server[2174]: 400793.07.326.097 I slot print_timing: id  0 | task 34093 |    graphs reused =      34140
+2026-11-04T19:27:53-05:00 kala llama-server[2174]: 400793.07.326.279 I slot      release: id  0 | task 34093 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:27:53-05:00 kala llama-server[2174]: 400793.07.326.313 I srv  update_slots: all slots are idle
+2026-11-04T19:27:53-05:00 kala llama-server[2174]: 400793.07.335.275 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.771
+2026-11-04T19:27:53-05:00 kala llama-server[2174]: 400793.07.335.289 I slot launch_slot_: id  0 | task 34607 | processing task, is_child = 0
+2026-11-04T19:28:03-05:00 kala llama-server[2174]: 400793.18.101.146 I slot print_timing: id  0 | task 34607 | n_decoded =    100, tg =  27.44 t/s
+2026-11-04T19:28:06-05:00 kala llama-server[2174]: 400793.21.109.337 I slot print_timing: id  0 | task 34607 | n_decoded =    181, tg =  27.21 t/s
+2026-11-04T19:28:09-05:00 kala llama-server[2174]: 400793.24.126.489 I slot print_timing: id  0 | task 34607 | n_decoded =    262, tg =  27.09 t/s
+2026-11-04T19:28:13-05:00 kala llama-server[2174]: 400793.27.143.401 I slot print_timing: id  0 | task 34607 | n_decoded =    343, tg =  27.04 t/s
+2026-11-04T19:28:16-05:00 kala llama-server[2174]: 400793.30.167.077 I slot print_timing: id  0 | task 34607 | n_decoded =    424, tg =  26.99 t/s
+2026-11-04T19:28:19-05:00 kala llama-server[2174]: 400793.33.192.201 I slot print_timing: id  0 | task 34607 | n_decoded =    505, tg =  26.95 t/s
+2026-11-04T19:28:19-05:00 kala llama-server[2174]: 400793.33.452.280 I slot print_timing: id  0 | task 34607 | prompt eval time =    7121.13 ms /  1719 tokens (    4.14 ms per token,   241.39 tokens per second)
+2026-11-04T19:28:19-05:00 kala llama-server[2174]: 400793.33.452.295 I slot print_timing: id  0 | task 34607 |        eval time =   18995.83 ms /   512 tokens (   37.10 ms per token,    26.95 tokens per second)
+2026-11-04T19:28:19-05:00 kala llama-server[2174]: 400793.33.452.297 I slot print_timing: id  0 | task 34607 |       total time =   26116.96 ms /  2231 tokens
+2026-11-04T19:28:19-05:00 kala llama-server[2174]: 400793.33.452.299 I slot print_timing: id  0 | task 34607 |    graphs reused =      34648
+2026-11-04T19:28:19-05:00 kala llama-server[2174]: 400793.33.452.488 I slot      release: id  0 | task 34607 | stop processing: n_tokens = 2230, truncated = 0
+2026-11-04T19:28:19-05:00 kala llama-server[2174]: 400793.33.452.522 I srv  update_slots: all slots are idle

@@ -1,0 +1,27 @@
+config          workload         pp before  pp after     chg  tg before  tg after     chg  same reply
+spec_none       extract-thermal      998.0    1001.0   +0.3%      97.10     97.36   +0.3%  yes
+spec_none       extract-smi          865.4     865.1   -0.0%      97.10     97.22   +0.1%  yes
+spec_none       freewrite            205.4     205.4   +0.0%      99.26     99.96   +0.7%  yes
+ngram_simple    extract-thermal     1001.9    1001.3   -0.1%      90.68     98.15   +8.2%  yes
+ngram_simple    extract-smi          866.3     865.8   -0.1%     108.58    108.50   -0.1%  yes
+ngram_simple    freewrite            205.3     205.3   +0.0%      99.27     99.34   +0.1%  yes
+ngram_simple_n4 extract-thermal     1000.4    1001.2   +0.1%     103.12    103.62   +0.5%  yes
+ngram_simple_n4 extract-smi          865.7     865.3   -0.0%     115.27    115.17   -0.1%  yes
+ngram_simple_n4 freewrite            205.4     205.4   +0.0%      97.49     97.77   +0.3%  yes
+ngram_map_k     extract-thermal     1001.2    1001.3   +0.0%      96.89     97.19   +0.3%  yes
+ngram_map_k     extract-smi          864.6     865.1   +0.1%     101.10    101.30   +0.2%  yes
+ngram_map_k     freewrite            205.3     205.3   +0.0%      99.24     99.37   +0.1%  yes
+ngram_mod       extract-thermal      999.0    1002.0   +0.3%      96.78    100.55   +3.9%  yes
+ngram_mod       extract-smi          865.3     865.0   -0.0%     102.26    102.05   -0.2%  yes
+ngram_mod       freewrite            205.3     205.3   +0.0%      99.15     99.00   -0.2%  yes
+ngram_cache     extract-thermal     1000.2    1001.1   +0.1%      96.62     96.88   +0.3%  yes
+ngram_cache     extract-smi          865.7     865.4   -0.0%      92.69     93.44   +0.8%  yes
+ngram_cache     freewrite            205.1     205.3   +0.1%      96.73     96.00   -0.8%  yes
+par4_c1         freewrite            141.8     204.4  +44.1%      97.66     96.91   -0.8%  yes
+par4_c2         freewrite            153.8     199.2  +29.5%      69.00     68.87   -0.2%  yes
+par4_c2         freewrite                                        125.19    127.60   +1.9%  (combined, 2 at once)
+par4_c4         freewrite            129.1     114.8  -11.0%      43.31     42.43   -2.0%  yes
+par4_c4         freewrite                                        160.59    149.95   -6.6%  (combined, 4 at once)
+spec_none2      extract-thermal     1000.9    1001.7   +0.1%      96.81     97.04   +0.2%  yes
+spec_none2      extract-smi          865.8     866.0   +0.0%      96.93     97.25   +0.3%  yes
+spec_none2      freewrite            205.3     205.3   +0.0%      99.55     99.37   -0.2%  yes

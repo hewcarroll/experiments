@@ -1,0 +1,34 @@
+# same binaries as 10-29?
+2ad245c06fda006bef46d41c52e324d373d0d5f247f40f9eea7b8117ec9a4f59  /home/hew/.lmstudio/extensions/backends/llama.cpp-linux-x86_64-vulkan-avx2-2.17.0/llama-server
+ec7609266d99fe9cf57605ecaed5cda65436fce6f6b127b7e0d50dfb92c74614  /home/hew/.lmstudio/extensions/backends/llama.cpp-linux-x86_64-vulkan-avx2-2.17.0/libggml-vulkan.so
+cc7b4837a916f29469f721c8d61a308e1b96e50cd6227b0e85581727ef3b81bd  /home/hew/scratch-p100-2026-10-29/b11988/llama-b11988/llama-server
+bfd4347a0943be943ef586f551e53d9579fb0326d504b6e6abd11007d5d77b2d  /home/hew/scratch-p100-2026-10-29/b11988/llama-b11988/libggml-vulkan.so
+# production unit
+ExecStart={ path=/home/hew/.lmstudio/extensions/backends/llama.cpp-linux-x86_64-vulkan-avx2-2.17.0/llama-server ; argv[]=/home/hew/.lmstudio/extensions/backends/llama.cpp-linux-x86_64-vulkan-avx2-2.17.0/llama-server -m /home/hew/.lmstudio/models/bartowski/Qwen2.5-14B-Instruct-GGUF/Qwen2.5-14B-Instruct-Q4_K_S.gguf --device Vulkan0 -ngl 999 --jinja -c 8192 --parallel 1 -t 8 -b 1024 -ub 512 --host 0.0.0.0 --port 1234 ; ignore_errors=no ; start_time=[n/a] ; stop_time=[n/a] ; pid=0 ; code=(null) ; status=0/0 }
+# fan service
+active
+16c1d4db3cdc2a67ec7a3cacd6f232d2bfdfafaa195ef747d1bf438c000b2816  /home/hew/gpu-fan/gpu_fan.py
+# kala system unit: /etc/systemd/system/gpu-fan.service (installed by install.sh)
+[Unit]
+Description=Drive kala's case fans from the GPU temperature (the P100 has no fan of its own)
+After=systemd-modules-load.service
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/usr/bin/python3 -I /usr/local/sbin/gpu-fan
+# After any stop or crash: all headers to 100 % until the restart takes over again.
+ExecStopPost=/usr/bin/python3 -I /usr/local/sbin/gpu-fan full
+Restart=always
+RestartSec=5
+Nice=-5
+NoNewPrivileges=yes
+ProtectSystem=full
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
+# kernel / driver
+6.18.7-76061807-generic
+driver_version, vbios_version, pcie.link.gen.current, pcie.link.width.current
+580.159.03, 86.00.4D.00.01, 3, 16

@@ -1,0 +1,6 @@
+window up: stopping production 19:43:55
+up_nodot start 19:44:12 at 52 C
+up_dot start 19:45:20 at 50 C
+up_nodot_spec start 19:46:27 at 50 C
+window up done 19:47:21
+production: active, health {"status":"ok"} 19:47:24

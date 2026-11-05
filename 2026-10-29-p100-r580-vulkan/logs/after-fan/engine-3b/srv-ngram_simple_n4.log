@@ -1,0 +1,108 @@
+0.00.038.409 I srv          init: using 15 threads for HTTP server
+0.00.038.471 I srv         start: binding port with default address family
+0.00.039.590 I srv  llama_server: loading model
+0.00.039.593 I srv    load_model: loading model '/home/hew/.lmstudio/models/vision/Qwen2.5-VL-3B-Instruct-Q4_K_M.gguf'
+0.00.039.608 I common_init_result: fitting params to device memory ...
+0.00.039.608 I common_init_result: (for bugs during this step try to reproduce them with -fit off, or provide --verbose logs if the bug only occurs with -fit on)
+0.00.306.231 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.774.808 W llama_context: n_ctx_seq (8192) < n_ctx_train (128000) -- the full capacity of the model will not be utilized
+0.00.801.830 I common_init_from_params: warming up the model with an empty run - please wait ... (--no-warmup to disable)
+0.00.819.625 I srv    load_model: initializing slots, n_slots = 1
+0.00.843.039 I common_speculative_impl_ngram_simple: adding speculative implementation 'ngram-simple'
+0.00.843.046 I common_speculative_impl_ngram_simple: - size_n=4, size_m=16, min_hits=1
+0.00.843.053 I srv    load_model: speculative decoding context initialized
+0.00.843.055 I slot   load_model: id  0 | task -1 | new slot, n_ctx = 8192
+0.00.843.150 I srv    load_model: prompt cache is enabled, size limit: 8192 MiB
+0.00.843.150 I srv    load_model: use `--cache-ram 0` to disable the prompt cache
+0.00.843.153 I srv    load_model: for more info see https://github.com/ggml-org/llama.cpp/pull/16391
+0.00.843.154 I srv    load_model: context checkpoints enabled, max = 32, min spacing = 256
+0.00.843.189 W srv          init: --cache-idle-slots requires --kv-unified, disabling
+0.00.849.235 I init: chat template, example_format: '<|im_start|>system
+You are a helpful assistant<|im_end|>
+<|im_start|>user
+Hello<|im_end|>
+<|im_start|>assistant
+Hi there<|im_end|>
+<|im_start|>user
+How are you?<|im_end|>
+<|im_start|>assistant
+'
+0.00.851.403 I srv          init: init: chat template, thinking = 0
+0.00.851.440 I srv  llama_server: model loaded
+0.00.851.444 I srv  llama_server: server is listening on http://127.0.0.1:18081
+0.00.851.450 I srv  update_slots: all slots are idle
+0.01.083.760 I srv  params_from_: Chat format: peg-native
+0.01.083.812 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = -1
+0.01.083.813 I srv  get_availabl: updating prompt cache
+0.01.083.816 I srv          load:  - looking for better prompt, base f_keep = -1.000, sim = 0.000
+0.01.083.819 I srv        update:  - cache state: 0 prompts, 0.000 MiB (limits: 8192.000 MiB, 8192 tokens, 8589934592 est)
+0.01.083.820 I srv  get_availabl: prompt cache update took 0.01 ms
+0.01.083.852 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.02.383.062 I slot print_timing: id  0 | task 0 | n_decoded =    100, tg = 102.93 t/s
+0.04.690.803 I slot print_timing: id  0 | task 0 | prompt eval time =     327.69 ms /    67 tokens (    4.89 ms per token,   204.46 tokens per second)
+0.04.690.811 I slot print_timing: id  0 | task 0 |        eval time =    3279.24 ms /   320 tokens (   10.25 ms per token,    97.58 tokens per second)
+0.04.690.812 I slot print_timing: id  0 | task 0 |       total time =    3606.93 ms /   387 tokens
+0.04.690.817 I slot print_timing: id  0 | task 0 |    graphs reused =        283
+0.04.690.818 I slot print_timing: id  0 | task 0 | draft acceptance = 0.33333 (   13 accepted /    39 generated)
+0.04.690.845 I statistics     ngram-simple: #calls(b,g,a) =    1    305     13, #gen drafts =     13, #acc drafts =     8, #gen tokens =     39, #acc tokens =    13, dur(b,g,a) = 0.000, 0.355, 0.002 ms
+0.04.690.883 I slot      release: id  0 | task 0 | stop processing: n_tokens = 386, truncated = 0
+0.04.690.895 I srv  update_slots: all slots are idle
+0.04.748.116 I srv  params_from_: Chat format: peg-native
+0.04.748.210 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 38533884406
+0.04.748.211 I srv  get_availabl: updating prompt cache
+0.04.748.237 W srv   prompt_save:  - saving prompt with length 386, total state size = 13.579 MiB (draft: 0.000 MiB)
+0.04.755.653 I srv          load:  - looking for better prompt, base f_keep = 0.010, sim = 0.004
+0.04.755.656 I srv        update:  - cache state: 1 prompts, 13.579 MiB (limits: 8192.000 MiB, 8192 tokens, 232876 est)
+0.04.755.657 I srv        update:    - prompt 0x600b81b81d20:     386 tokens, checkpoints:  0,    13.579 MiB
+0.04.755.657 I srv  get_availabl: prompt cache update took 7.45 ms
+0.04.755.686 I slot launch_slot_: id  0 | task 308 | processing task, is_child = 0
+0.06.655.295 I slot print_timing: id  0 | task 308 | n_decoded =    100, tg = 104.96 t/s
+0.08.028.378 I slot print_timing: id  0 | task 308 | prompt eval time =     946.86 ms /   948 tokens (    1.00 ms per token,  1001.21 tokens per second)
+0.08.028.387 I slot print_timing: id  0 | task 308 |        eval time =    2325.81 ms /   241 tokens (    9.65 ms per token,   103.62 tokens per second)
+0.08.028.388 I slot print_timing: id  0 | task 308 |       total time =    3272.67 ms /  1189 tokens
+0.08.028.389 I slot print_timing: id  0 | task 308 |    graphs reused =        388
+0.08.028.391 I slot print_timing: id  0 | task 308 | draft acceptance = 0.57246 (   79 accepted /   138 generated)
+0.08.028.422 I statistics     ngram-simple: #calls(b,g,a) =    2    466     59, #gen drafts =     59, #acc drafts =    45, #gen tokens =    177, #acc tokens =    92, dur(b,g,a) = 0.001, 0.802, 0.021 ms
+0.08.028.541 I slot      release: id  0 | task 308 | stop processing: n_tokens = 1188, truncated = 0
+0.08.028.578 I srv  update_slots: all slots are idle
+0.08.037.189 I srv  params_from_: Chat format: peg-native
+0.08.037.284 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 38537222065
+0.08.037.286 I srv  get_availabl: updating prompt cache
+0.08.037.316 W srv   prompt_save:  - saving prompt with length 1188, total state size = 41.789 MiB (draft: 0.000 MiB)
+0.08.059.921 I srv          load:  - looking for better prompt, base f_keep = 0.039, sim = 0.065
+0.08.059.925 I srv        update:  - cache state: 2 prompts, 55.368 MiB (limits: 8192.000 MiB, 8192 tokens, 232883 est)
+0.08.059.925 I srv        update:    - prompt 0x600b81b81d20:     386 tokens, checkpoints:  0,    13.579 MiB
+0.08.059.926 I srv        update:    - prompt 0x600b81b7da30:    1188 tokens, checkpoints:  0,    41.789 MiB
+0.08.059.926 I srv  get_availabl: prompt cache update took 22.64 ms
+0.08.059.953 I slot launch_slot_: id  0 | task 471 | processing task, is_child = 0
+0.09.857.286 I slot print_timing: id  0 | task 471 | n_decoded =    103, tg = 104.58 t/s
+0.12.860.887 I slot print_timing: id  0 | task 471 | n_decoded =    459, tg = 115.08 t/s
+0.13.040.187 I slot print_timing: id  0 | task 471 | prompt eval time =     812.44 ms /   703 tokens (    1.16 ms per token,   865.30 tokens per second)
+0.13.040.193 I slot print_timing: id  0 | task 471 |        eval time =    4167.78 ms /   480 tokens (    8.68 ms per token,   115.17 tokens per second)
+0.13.040.194 I slot print_timing: id  0 | task 471 |       total time =    4980.22 ms /  1183 tokens
+0.13.040.195 I slot print_timing: id  0 | task 471 |    graphs reused =        584
+0.13.040.196 I slot print_timing: id  0 | task 471 | draft acceptance = 0.72894 (  199 accepted /   273 generated)
+0.13.040.213 I statistics     ngram-simple: #calls(b,g,a) =    3    746    150, #gen drafts =    150, #acc drafts =   119, #gen tokens =    450, #acc tokens =   291, dur(b,g,a) = 0.001, 1.430, 0.050 ms
+0.13.040.276 I slot      release: id  0 | task 471 | stop processing: n_tokens = 1182, truncated = 0
+0.13.040.295 I srv  update_slots: all slots are idle
+0.13.045.394 I srv  params_from_: Chat format: peg-native
+0.13.045.592 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = 38542233804
+0.13.045.595 I srv  get_availabl: updating prompt cache
+0.13.045.669 W srv   prompt_save:  - saving prompt with length 1182, total state size = 41.578 MiB (draft: 0.000 MiB)
+0.13.070.841 I srv          load:  - looking for better prompt, base f_keep = 0.003, sim = 0.060
+0.13.070.845 I srv        update:  - cache state: 3 prompts, 96.946 MiB (limits: 8192.000 MiB, 8192 tokens, 232884 est)
+0.13.070.846 I srv        update:    - prompt 0x600b81b81d20:     386 tokens, checkpoints:  0,    13.579 MiB
+0.13.070.846 I srv        update:    - prompt 0x600b81b7da30:    1188 tokens, checkpoints:  0,    41.789 MiB
+0.13.070.846 I srv        update:    - prompt 0x600b81bba700:    1182 tokens, checkpoints:  0,    41.578 MiB
+0.13.070.847 I srv  get_availabl: prompt cache update took 25.25 ms
+0.13.070.874 I slot launch_slot_: id  0 | task 753 | processing task, is_child = 0
+0.15.868.597 I slot print_timing: id  0 | task 753 | n_decoded =    246, tg =  99.54 t/s
+0.16.670.225 I slot print_timing: id  0 | task 753 | prompt eval time =     326.23 ms /    67 tokens (    4.87 ms per token,   205.38 tokens per second)
+0.16.670.234 I slot print_timing: id  0 | task 753 |        eval time =    3273.10 ms /   320 tokens (   10.23 ms per token,    97.77 tokens per second)
+0.16.670.236 I slot print_timing: id  0 | task 753 |       total time =    3599.33 ms /   387 tokens
+0.16.670.237 I slot print_timing: id  0 | task 753 |    graphs reused =        866
+0.16.670.239 I slot print_timing: id  0 | task 753 | draft acceptance = 0.33333 (   13 accepted /    39 generated)
+0.16.670.271 I statistics     ngram-simple: #calls(b,g,a) =    4   1051    163, #gen drafts =    163, #acc drafts =   127, #gen tokens =    489, #acc tokens =   304, dur(b,g,a) = 0.001, 1.794, 0.055 ms
+0.16.670.307 I slot      release: id  0 | task 753 | stop processing: n_tokens = 386, truncated = 0
+0.16.670.323 I srv  update_slots: all slots are idle
+0.16.679.718 I srv    operator(): operator(): cleaning up before exit...

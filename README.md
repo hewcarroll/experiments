@@ -7,7 +7,7 @@ https://hewcarroll.com/experiments/.
 | Date | Experiment | Status |
 |---|---|---|
 | 2026-10-30 | [Two requests at a time on an Intel Arc B580](2026-10-30-darwin-two-slots/) | done |
-| 2026-10-29 | [Tuning a throttling Tesla P100 from the driver up](2026-10-29-p100-r580-vulkan/) | ongoing |
+| 2026-10-29 | [Tuning a throttling Tesla P100 from the driver up](2026-10-29-p100-r580-vulkan/) | done (rerun 2026-11-04 with a ducted fan) |
 
 Each experiment folder has the same shape: a README with the question, setup, results and steps to replicate, then
 `scripts/`, `data/`, `screenshots/` (with the source text each image was rendered from) and, where they apply,

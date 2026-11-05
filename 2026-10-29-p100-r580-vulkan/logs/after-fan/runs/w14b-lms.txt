@@ -1,0 +1,6 @@
+window lms: stopping production 19:38:34
+lms_base start 19:38:56 at 51 C
+lms_spec start 19:39:52 at 53 C
+lms_par4 start 19:40:44 at 54 C
+window lms done 19:43:52
+production: active, health {"status":"ok"} 19:43:55
