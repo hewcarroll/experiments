@@ -1,0 +1,3 @@
+# /home/hew/build/rust-hwbench/target/release/rust-hwbench
+07bcd5fc4e60e6ad65a3a7cdb6635ac5828acd6720df7d823336fd224d8848e7  /home/hew/build/rust-hwbench/target/release/rust-hwbench
+# source: rust-hwbench c55a051 working tree in ~/build/rust-hwbench-stats

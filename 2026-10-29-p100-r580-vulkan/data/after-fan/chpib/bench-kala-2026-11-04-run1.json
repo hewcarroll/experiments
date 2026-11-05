@@ -1,0 +1,277 @@
+{
+  "results": [
+    {
+      "componentType": "CPU",
+      "cvPercent": 0.3,
+      "durationMs": 7949,
+      "error": null,
+      "medianCi95": [
+        19.27,
+        19.28
+      ],
+      "medianCiValid": true,
+      "medianRaw": 19.28,
+      "metrics": [
+        {
+          "description": "Single-threaded FP32 matrix multiply",
+          "name": "FP32 Single-Core",
+          "unit": "GFLOPS",
+          "value": 19.28
+        },
+        {
+          "description": "Aggregate FP32 throughput across all cores",
+          "name": "FP32 Multi-Core",
+          "unit": "GFLOPS",
+          "value": 93.76
+        },
+        {
+          "description": "Single-threaded FP64 matrix multiply",
+          "name": "FP64 Single-Core",
+          "unit": "GFLOPS",
+          "value": 9.75
+        },
+        {
+          "description": "Aggregate FP64 throughput across all cores",
+          "name": "FP64 Multi-Core",
+          "unit": "GFLOPS",
+          "value": 19.32
+        },
+        {
+          "description": "Single-threaded INT32 multiply-add",
+          "name": "INT32 Single-Core",
+          "unit": "GIOPS",
+          "value": 12.58
+        },
+        {
+          "description": "Aggregate INT32 throughput across all cores",
+          "name": "INT32 Multi-Core",
+          "unit": "GIOPS",
+          "value": 71.45
+        },
+        {
+          "description": "Aggregate multi-core / single-core FP32 speedup",
+          "name": "MT Scaling",
+          "unit": "x",
+          "value": 4.86
+        },
+        {
+          "description": "L1 cache random access latency",
+          "name": "L1 R-Lat",
+          "unit": "ns",
+          "value": 1.02
+        },
+        {
+          "description": "L2 cache random access latency",
+          "name": "L2 R-Lat",
+          "unit": "ns",
+          "value": 2.39
+        },
+        {
+          "description": "L3 cache random access latency",
+          "name": "L3 R-Lat",
+          "unit": "ns",
+          "value": 15.74
+        },
+        {
+          "description": "Main memory random access latency",
+          "name": "Memory R-Lat",
+          "unit": "ns",
+          "value": 62.98
+        }
+      ],
+      "runCount": 61,
+      "score": 1570,
+      "scoreCi95": [
+        1569,
+        1570
+      ],
+      "startedAtUnixMs": 1793842573855,
+      "stdDev": 0.05,
+      "warmupCount": 3
+    },
+    {
+      "componentType": "GPU",
+      "cvPercent": 3.9,
+      "durationMs": 4160,
+      "error": null,
+      "medianCi95": [
+        4.13,
+        4.13
+      ],
+      "medianCiValid": true,
+      "medianRaw": 4.13,
+      "metrics": [
+        {
+          "description": "FP32 multiply-add throughput via compute shader",
+          "name": "FP32 Compute",
+          "unit": "TFLOPS",
+          "value": 4.13
+        },
+        {
+          "description": "FP16 unavailable on this adapter",
+          "name": "FP16 Compute",
+          "unit": "n/a",
+          "value": 0.0
+        },
+        {
+          "description": "INT32 multiply-add throughput",
+          "name": "INT32 Compute",
+          "unit": "TOPS",
+          "value": 2.58
+        }
+      ],
+      "runCount": 928,
+      "score": 2613,
+      "scoreCi95": [
+        2613,
+        2613
+      ],
+      "startedAtUnixMs": 1793842581805,
+      "stdDev": 0.16,
+      "warmupCount": 2
+    },
+    {
+      "componentType": "RAM",
+      "cvPercent": 0.4,
+      "durationMs": 4286,
+      "error": null,
+      "medianCi95": [
+        27.09,
+        27.12
+      ],
+      "medianCiValid": true,
+      "medianRaw": 27.11,
+      "metrics": [
+        {
+          "description": "b[i] = a[i]",
+          "name": "Copy",
+          "unit": "GB/s",
+          "value": 24.65
+        },
+        {
+          "description": "b[i] = scalar * a[i]",
+          "name": "Scale",
+          "unit": "GB/s",
+          "value": 24.62
+        },
+        {
+          "description": "c[i] = a[i] + b[i]",
+          "name": "Add",
+          "unit": "GB/s",
+          "value": 27.15
+        },
+        {
+          "description": "a[i] = b[i] + scalar * c[i]",
+          "name": "Triad",
+          "unit": "GB/s",
+          "value": 27.11
+        },
+        {
+          "description": "Total test buffer per array",
+          "name": "Buffer Size",
+          "unit": "MB",
+          "value": 128.0
+        }
+      ],
+      "runCount": 68,
+      "score": 2614,
+      "scoreCi95": [
+        2612,
+        2616
+      ],
+      "startedAtUnixMs": 1793842585965,
+      "stdDev": 0.11,
+      "warmupCount": 3
+    },
+    {
+      "componentType": "GPU_MEMORY",
+      "cvPercent": 9.7,
+      "durationMs": 2615,
+      "error": null,
+      "medianCi95": [
+        380.73,
+        382.88
+      ],
+      "medianCiValid": true,
+      "medianRaw": 381.37,
+      "metrics": [
+        {
+          "description": "GPU-to-GPU memory copy via compute shader",
+          "name": "Internal Bandwidth",
+          "unit": "GB/s",
+          "value": 381.37
+        },
+        {
+          "description": "CPU-to-GPU write bandwidth",
+          "name": "Upload Bandwidth",
+          "unit": "GB/s",
+          "value": 5.04
+        },
+        {
+          "description": "GPU-to-CPU readback bandwidth",
+          "name": "Download Bandwidth",
+          "unit": "GB/s",
+          "value": 9.79
+        },
+        {
+          "description": "Test buffer size",
+          "name": "Buffer Size",
+          "unit": "MB",
+          "value": 128.0
+        }
+      ],
+      "runCount": 2688,
+      "score": 4813,
+      "scoreCi95": [
+        4807,
+        4828
+      ],
+      "startedAtUnixMs": 1793842590252,
+      "stdDev": 38.14,
+      "warmupCount": 2
+    },
+    {
+      "componentType": "NPU",
+      "cvPercent": 0.0,
+      "durationMs": 0,
+      "error": "No dedicated AI accelerator detected on this system.",
+      "medianCi95": [
+        0.0,
+        0.0
+      ],
+      "medianCiValid": false,
+      "medianRaw": 0.0,
+      "metrics": [
+        {
+          "description": "No dedicated AI accelerator detected",
+          "name": "Status",
+          "unit": "",
+          "value": 0.0
+        },
+        {
+          "description": "NPU support requires ONNX Runtime with DirectML/CoreML provider",
+          "name": "Note",
+          "unit": "",
+          "value": 0.0
+        }
+      ],
+      "runCount": 0,
+      "score": null,
+      "scoreCi95": null,
+      "startedAtUnixMs": 1793842592867,
+      "stdDev": 0.0,
+      "warmupCount": 0
+    }
+  ],
+  "system": {
+    "cpuCoresLogical": 16,
+    "cpuCoresPhysical": 8,
+    "cpuFrequencyMhz": 1122,
+    "cpuModel": "11th Gen Intel(R) Core(TM) i7-11700K @ 3.60GHz",
+    "gpuBackend": "Vulkan",
+    "gpuIsDiscrete": true,
+    "gpuName": "Tesla P100-PCIE-16GB",
+    "os": "Pop!_OS 24.04",
+    "ramTotalGb": 31.110519409179688
+  }
+}

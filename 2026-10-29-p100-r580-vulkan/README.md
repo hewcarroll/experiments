@@ -53,10 +53,10 @@ Energy is GPU board power only.
 - **Running cool costs less energy.** At full clock the card spends 6.5 to 7.0 J on each generated token. Pinned at its
   405 MHz floor on October 29 it spent 9.6 to 10.1 J. Ten answers now take 45.9 kJ instead of 55.1 kJ and 4.3 minutes
   instead of 10.7.
-- **Partly throttled was the most efficient.** I didn't expect this one. With the fan on the BIOS curve the card settled
+- **Partly throttled beat full speed.** I didn't expect this one. With the fan on the BIOS curve the card settled
   around 800 MHz at 114 to 116 W and spent only 5.7 to 5.8 J a token. Its ten answers used 42.3 kJ, 8 % less than at
   full speed, and took 15 % longer. Slowing the card part way saves energy while dropping it to the floor wastes it.
-  Now that it doesn't throttle the power limit becomes a real trade between speed and energy (see the root test below).
+  That sent me to the power limit next, which turned out to do the same job better (see the power limits below).
 - **Heat still costs a little.** At the same 1328 MHz the card drew 175 W in the first answer at 48 to 55 °C and 188 W
   at 66 to 67 °C, so energy per token rose from 6.5 to 7.0 J as it warmed. Hot silicon leaks more current, which is most
   likely what that is.
@@ -64,7 +64,9 @@ Energy is GPU board power only.
   throttle. They compared settings with each other, so the fan had nothing to fix there. Rerun on November 4 most
   rows matched October 29 within 1 %. Every single-request reply on the 14B model came out
   byte-identical to October 29's, speculation accepted the same 238 of 315 drafted tokens and the 8-bit trap still
-  holds prompts to 18.3 tok/s. Side-by-side tables: `data/after-fan/*/compare.txt`.
+  holds prompts to 18.3 tok/s. Side-by-side tables: `data/after-fan/*/compare.txt`. CH-PIB's benchmark
+  (rust-hwbench c55a051, three runs in a row) scored the GPU at 2613 to 2617 against 2613 in October. Its GPU test
+  lasts about four seconds and peaked at 44 °C, far too short to reach the throttle (`data/after-fan/chpib/`).
 
 The rows that moved come down to three things and none of them is the fan's doing directly:
 
@@ -92,7 +94,7 @@ The rows that moved come down to three things and none of them is the fan's doin
 - NVIDIA driver R580 exposes no clock offsets on this card (an allowed range of 0 to 0 MHz), no clock locking, no
   target temperature and no lower power states. The power limit and application clocks work, but even their lowest
   settings sit above the throttled operating point, so they can't lift the ceiling. Probed again on November 4 with the
-  same results.
+  same results. With the fan in, the power limit does help (see November 4: power limits).
 - R580's Vulkan driver reports 4×8-bit integer dot products as *accelerated* on the P100, which has no DP4A
   instruction. Current llama.cpp builds trust that flag and take an int8 path that made prompts 10× slower here
   (185 → 18 tok/s, 12× on November 4 with the card already at full clock) and generation 30 % slower.
@@ -111,7 +113,8 @@ The rows that moved come down to three things and none of them is the fan's doin
 - That LM Studio's 2.17.0 Linux Vulkan runtime ships without int8 kernels (0 against 476 in upstream b11988).
 - The R580 clock-offset range on a P100 (0 to 0), measured through NVML.
 - N-gram speculation and parallel-slot results on a P100, and the b11988 speculation regression.
-- Energy per token cool against throttled on a P100, and that a partly throttled card used the least.
+- Energy per token cool against throttled on a P100, and that a partly throttled card used less than a full-speed one.
+- A power-limit sweep on a cooled P100 PCIe: at 125 W the same work takes 24 % less GPU energy and 14 % longer.
 - A measured before and after for an end-duct fan on a P100 PCIe, with every other layer held the same.
 
 The prompt-speed collapse itself confirms an earlier report from TheTriumphantFox on two P100s under Ollama:
@@ -202,24 +205,44 @@ The scripts were written for one machine; set the paths at the top of each befor
 7. **Re-render the screenshots** from their source text: `node ../tools/render-terminal.mjs OUT.png "Title"
    screenshots/source/NAME.txt`.
 
-## Not yet tested: settings that need root
+## November 4: power limits
 
-The power limit and application clocks can only be changed as root. They reset at reboot. On October 29 I expected no
-gain from them because the throttled card already ran below their lowest settings. The November 4 results change
-that. The card now runs at full clock and the partly throttled run used 8 % less energy for ten answers, so a power cap
-is worth measuring. `scripts/after-fan/powercap_test.sh` runs the same ten-request test at 250, 200, 175, 150 and
-125 W, each from idle, and puts the limit back to 250 W on exit. It hasn't been run yet.
+With the throttle gone I ran the root test the October 29 write-up had left open. `scripts/after-fan/powercap_test.sh`
+ran the same ten-answer test at five power limits, each started from an idle card at 37 to 40 °C, with the gpu-fan
+service driving the fans throughout. It put the limit back to 250 W and persistence mode back off at the end.
+
+| Limit | Generation, 10th answer | Average while generating | Energy per token | GPU energy, ten answers | Time | Hottest |
+|---|---|---|---|---|---|---|
+| 250 W (default) | 27.0 tok/s | 183 W | 6.6 J | 45.6 kJ | 4.33 min | 66 °C |
+| 200 W | 27.0 tok/s | 184 W | 6.6 J | 45.9 kJ (+1 %) | 4.34 min | 66 °C |
+| 175 W | 26.6 tok/s | 169 W | 6.2 J | 43.2 kJ (−5 %) | 4.39 min (+1 %) | 63 °C |
+| 150 W | 25.6 tok/s | 145 W | 5.5 J | 38.9 kJ (−15 %) | 4.56 min (+5 %) | 60 °C |
+| 125 W | 23.8 tok/s | 120 W | 4.9 J | 34.8 kJ (−24 %) | 4.93 min (+14 %) | 57 °C |
+
+Data: `data/after-fan/powercap/` (summary, per-request analysis, telemetry, fan log), run log
+`logs/after-fan/runs/powercap-run.txt`, screenshot `screenshots/powercap.png`. These figures come from
+`summarize_powercap.py`, which adds up power over the whole load window, so they can differ from `analyze.py`'s
+per-request sums by 0.1 kJ.
+
+- **200 W does nothing.** The card draws about 185 to 195 W at full clock, so the cap never engages.
+- **Below that every step saves more energy than it costs in time.** At 125 W, the lowest limit the driver accepts,
+  ten answers take 24 % less GPU energy and 14 % longer. The clock settles around 1060 MHz instead of 1328.
+- **A power cap beats a hot card.** The partly throttled BIOS-curve run took 15 % longer than full speed and saved
+  8 % energy. The 125 W cap took 14 % longer and saved 24 %. At about the same power the capped card ran at 57 °C and
+  around 1060 MHz, while the throttled one sat at 79 °C and around 800 MHz. A cooler chip leaks less, which leaves
+  more of the same power for work. That's my reading of it rather than something I could measure on this card.
+- **No thermal slowdown at any limit.** The clock-event bits never show it during these runs.
+
+The application clocks (`-ac`) are still untested. The power limit resets at reboot.
 
 ```bash
 sudo nvidia-smi -i 0 -pm 1              # keep settings while testing
-sudo nvidia-smi -i 0 -pl 175            # a power cap, anywhere from 125 to 250 W
+sudo nvidia-smi -i 0 -pl 150            # a power cap, anywhere from 125 to 250 W
 sudo nvidia-smi -i 0 -pl 250            # back to the default cap
 sudo nvidia-smi -i 0 -ac 715,1037       # a clock cap (on Pascal this also turns boost off)
 sudo nvidia-smi -i 0 -rac               # undo the clock cap; -ac 715,1189 would leave boost off
 sudo nvidia-smi -i 0 -pm 0
 ```
-
-The deciding numbers are energy per token and sustained tokens per second.
 
 ## Limits
 

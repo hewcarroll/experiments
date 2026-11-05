@@ -1,0 +1,10 @@
+{"label": "pl175", "i": 0, "start": 1793844263.5, "wall_s": 26.45, "prompt_n": 1719, "pp_tok_s": 234.8, "gen_n": 512, "tg_tok_s": 26.89}
+{"label": "pl175", "i": 1, "start": 1793844290.0, "wall_s": 26.23, "prompt_n": 1719, "pp_tok_s": 241.5, "gen_n": 512, "tg_tok_s": 26.8}
+{"label": "pl175", "i": 2, "start": 1793844316.2, "wall_s": 26.3, "prompt_n": 1719, "pp_tok_s": 241.4, "gen_n": 512, "tg_tok_s": 26.72}
+{"label": "pl175", "i": 3, "start": 1793844342.5, "wall_s": 26.31, "prompt_n": 1719, "pp_tok_s": 241.4, "gen_n": 512, "tg_tok_s": 26.69}
+{"label": "pl175", "i": 4, "start": 1793844368.8, "wall_s": 26.32, "prompt_n": 1719, "pp_tok_s": 241.4, "gen_n": 512, "tg_tok_s": 26.68}
+{"label": "pl175", "i": 5, "start": 1793844395.1, "wall_s": 26.36, "prompt_n": 1719, "pp_tok_s": 241.2, "gen_n": 512, "tg_tok_s": 26.63}
+{"label": "pl175", "i": 6, "start": 1793844421.5, "wall_s": 26.37, "prompt_n": 1719, "pp_tok_s": 241.0, "gen_n": 512, "tg_tok_s": 26.63}
+{"label": "pl175", "i": 7, "start": 1793844447.9, "wall_s": 26.36, "prompt_n": 1719, "pp_tok_s": 240.9, "gen_n": 512, "tg_tok_s": 26.64}
+{"label": "pl175", "i": 8, "start": 1793844474.2, "wall_s": 26.38, "prompt_n": 1719, "pp_tok_s": 240.8, "gen_n": 512, "tg_tok_s": 26.63}
+{"label": "pl175", "i": 9, "start": 1793844500.6, "wall_s": 26.39, "prompt_n": 1719, "pp_tok_s": 240.7, "gen_n": 512, "tg_tok_s": 26.62}

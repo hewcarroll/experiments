@@ -1,0 +1,15 @@
+IDLE before : n=40 temp 40-41C sm 405/405/405 MHz(min/med/max) power avg 28 W max 28 W util avg 0% reasons {'idle': 40}
+req pp tok/s tg tok/s | prompt phase                     | generation phase
+  0    239.8    26.98 |   7.2s 0.58 J/tok |  19.0s 6.48 J/tok (P_tw 175 W, check 6.48) | request 4314 J :: n=38 temp 50-57C sm 1328/1328/1328 MHz(min/med/max) power avg 175 W max 184 W util avg 96% reasons {'none': 38}
+  1    243.8    26.97 |   7.1s 0.65 J/tok |  19.0s 6.74 J/tok (P_tw 182 W, check 6.74) | request 4572 J :: n=38 temp 57-60C sm 1328/1328/1328 MHz(min/med/max) power avg 182 W max 189 W util avg 96% reasons {'none': 38}
+  2    243.2    26.96 |   7.1s 0.65 J/tok |  19.0s 6.76 J/tok (P_tw 182 W, check 6.76) | request 4586 J :: n=37 temp 60-62C sm 1328/1328/1328 MHz(min/med/max) power avg 183 W max 191 W util avg 96% reasons {'none': 37}
+  3    243.1    26.96 |   7.1s 0.65 J/tok |  19.0s 6.79 J/tok (P_tw 183 W, check 6.79) | request 4601 J :: n=37 temp 62-63C sm 1328/1328/1328 MHz(min/med/max) power avg 184 W max 192 W util avg 96% reasons {'none': 37}
+  4    242.9    26.96 |   7.1s 0.66 J/tok |  19.0s 6.84 J/tok (P_tw 184 W, check 6.84) | request 4635 J :: n=38 temp 63-64C sm 1328/1328/1328 MHz(min/med/max) power avg 184 W max 192 W util avg 96% reasons {'none': 38}
+  5    242.6    27.44 |   7.1s 0.67 J/tok |  18.7s 6.74 J/tok (P_tw 185 W, check 6.74) | request 4597 J :: n=37 temp 63-65C sm 1328/1328/1328 MHz(min/med/max) power avg 185 W max 193 W util avg 98% reasons {'none': 37}
+  6    242.6    26.97 |   7.1s 0.65 J/tok |  19.0s 6.90 J/tok (P_tw 186 W, check 6.90) | request 4654 J :: n=38 temp 64-65C sm 1328/1328/1328 MHz(min/med/max) power avg 187 W max 193 W util avg 96% reasons {'none': 38}
+  7    242.0    26.97 |   7.1s 0.68 J/tok |  19.0s 6.91 J/tok (P_tw 186 W, check 6.91) | request 4706 J :: n=38 temp 64-66C sm 1328/1328/1328 MHz(min/med/max) power avg 186 W max 194 W util avg 96% reasons {'none': 38}
+  8    242.1    26.97 |   7.1s 0.65 J/tok |  19.0s 6.93 J/tok (P_tw 187 W, check 6.93) | request 4665 J :: n=38 temp 65-66C sm 1328/1328/1328 MHz(min/med/max) power avg 187 W max 194 W util avg 96% reasons {'none': 38}
+  9    241.9    26.96 |   7.1s 0.67 J/tok |  19.0s 6.88 J/tok (P_tw 185 W, check 6.88) | request 4682 J :: n=37 temp 65-66C sm 1328/1328/1328 MHz(min/med/max) power avg 186 W max 195 W util avg 96% reasons {'none': 37}
+LOAD overall: n=517 temp 40-66C sm 405/1328/1328 MHz(min/med/max) power avg 177 W max 195 W util avg 97% reasons {'idle': 1, 'none': 516}
+COOLDOWN    : n=119 temp 44-64C sm 405/1126/1328 MHz(min/med/max) power avg 34 W max 51 W util avg 1% reasons {'none': 6, 'idle': 113}
+cooldown temps every 10 s: [64, 55, 52, 49, 47, 45]
