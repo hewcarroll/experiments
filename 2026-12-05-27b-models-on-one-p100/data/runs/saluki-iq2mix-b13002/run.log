@@ -1,0 +1,67 @@
+[02:30:02] saluki-iq2mix-b13002: llama-bench pp512/tg128, 5 reps
+[02:32:11] saluki-iq2mix-b13002: bench exit 0
+[02:32:11] saluki-iq2mix-b13002: llama-bench pp512/tg128, 3 reps, with the int8 dot-product path LEFT ON
+[02:33:55] saluki-iq2mix-b13002: intdot bench exit 0
+[02:33:55] saluki-iq2mix-b13002: perplexity, wikitext-2 test, 40 chunks of 512
+[02:36:23] saluki-iq2mix-b13002: ppl exit 0: /home/hew/scratch-models-2026-12-05/harness/runs/saluki-iq2mix-b13002/ppl.stderr:Final estimate: PPL = 7.0282 +/- 0.17180
+[02:36:23] saluki-iq2mix-b13002: starting llama-server 
+[02:36:28] saluki-iq2mix-b13002: server ready
+[02:36:28] saluki-iq2mix-b13002: speed prompts (8, max 512 tokens, thinking off, temperature 0)
+8 tasks, 0 done, 8 to run
+8/8 last 32.532s gen 16.5 tok/s
+[02:39:58] saluki-iq2mix-b13002: BFCL v4 sample (400, thinking off, temperature 0)
+400 tasks, 0 done, 400 to run
+10/400 last 8.194s gen 16.4 tok/s
+20/400 last 5.599s gen 16.4 tok/s
+30/400 last 7.643s gen 16.5 tok/s
+40/400 last 8.006s gen 16.3 tok/s
+50/400 last 7.338s gen 16.5 tok/s
+60/400 last 6.702s gen 16.4 tok/s
+70/400 last 7.537s gen 16.5 tok/s
+80/400 last 7.368s gen 16.5 tok/s
+90/400 last 9.828s gen 16.5 tok/s
+100/400 last 7.689s gen 16.4 tok/s
+110/400 last 7.156s gen 16.4 tok/s
+120/400 last 7.017s gen 16.4 tok/s
+130/400 last 11.283s gen 16.4 tok/s
+140/400 last 10.484s gen 16.2 tok/s
+150/400 last 8.348s gen 16.4 tok/s
+160/400 last 8.702s gen 16.3 tok/s
+170/400 last 19.707s gen 16.4 tok/s
+180/400 last 8.975s gen 16.5 tok/s
+190/400 last 11.067s gen 16.4 tok/s
+200/400 last 11.093s gen 16.4 tok/s
+210/400 last 17.994s gen 16.4 tok/s
+220/400 last 10.636s gen 16.5 tok/s
+230/400 last 18.436s gen 16.4 tok/s
+240/400 last 13.089s gen 16.4 tok/s
+250/400 last 9.979s gen 16.4 tok/s
+260/400 last 18.77s gen 16.3 tok/s
+270/400 last 11.115s gen 16.4 tok/s
+280/400 last 16.012s gen 16.4 tok/s
+290/400 last 22.66s gen 16.4 tok/s
+300/400 last 25.079s gen 16.3 tok/s
+310/400 last 18.118s gen 16.3 tok/s
+320/400 last 21.654s gen 16.3 tok/s
+330/400 last 66.546s gen 16.3 tok/s
+340/400 last 10.272s gen 16.4 tok/s
+350/400 last 6.553s gen 16.5 tok/s
+360/400 last 23.671s gen 16.4 tok/s
+370/400 last 14.776s gen 16.4 tok/s
+380/400 last 11.794s gen 16.5 tok/s
+390/400 last 31.038s gen 16.4 tok/s
+400/400 last 12.524s gen 16.4 tok/s
+[04:05:00] saluki-iq2mix-b13002: GSM8K sample (150, thinking off, temperature 0)
+100 tasks, 0 done, 100 to run
+10/100 last 18.473s gen 16.5 tok/s
+20/100 last 13.244s gen 16.6 tok/s
+30/100 last 11.414s gen 16.6 tok/s
+40/100 last 9.201s gen 16.6 tok/s
+50/100 last 18.046s gen 16.5 tok/s
+60/100 last 13.755s gen 16.6 tok/s
+70/100 last 21.762s gen 16.5 tok/s
+80/100 last 15.588s gen 16.6 tok/s
+90/100 last 13.587s gen 16.9 tok/s
+100/100 last 19.375s gen 16.9 tok/s
+[04:33:33] saluki-iq2mix-b13002: server stopped
+[04:33:33] saluki-iq2mix-b13002: done

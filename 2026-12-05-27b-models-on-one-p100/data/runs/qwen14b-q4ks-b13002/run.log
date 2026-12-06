@@ -1,0 +1,3 @@
+[04:33:33] qwen14b-q4ks-b13002: llama-bench pp512/tg128, 5 reps
+[04:35:20] qwen14b-q4ks-b13002: bench exit 0
+[04:35:20] qwen14b-q4ks-b13002: done

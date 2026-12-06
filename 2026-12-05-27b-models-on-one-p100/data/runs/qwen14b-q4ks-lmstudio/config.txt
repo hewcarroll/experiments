@@ -1,0 +1,9 @@
+tag=qwen14b-q4ks-lmstudio
+bin=/home/hew/.lmstudio/extensions/backends/llama.cpp-linux-x86_64-vulkan-avx2-2.17.0
+model=/home/hew/.lmstudio/models/bartowski/Qwen2.5-14B-Instruct-GGUF/Qwen2.5-14B-Instruct-Q4_K_S.gguf
+extra=
+int_dot_disabled=0
+version: 1 (5190c2e)
+built with GNU 12.3.0 for Linux x86_64
+-rw-rw-r-- 1 hew hew 8573431936 Jul  4 01:02 /home/hew/.lmstudio/models/bartowski/Qwen2.5-14B-Instruct-GGUF/Qwen2.5-14B-Instruct-Q4_K_S.gguf
+Tesla P100-PCIE-16GB, 580.159.03, 86.00.4D.00.01, 250.00 W

@@ -1,0 +1,4 @@
+$ grep "Final estimate" data/runs/*/ppl.stderr
+data/runs/bonsai-pq2_0-prism/ppl.stderr:0.18.846.741 I perplexity: 14.02 seconds per pass - ETA 2.14.749.155 I Final estimate: PPL = 10.2643 +/- 0.30499
+data/runs/bonsai-q2_0-b13002/ppl.stderr:0.18.875.687 I perplexity: 14.55 seconds per pass - ETA 2.16.216.953 I Final estimate: PPL = 10.2688 +/- 0.30514
+data/runs/saluki-iq2mix-b13002/ppl.stderr:0.24.564.588 I perplexity: 20.64 seconds per pass - ETA 2.27.793.081 I Final estimate: PPL = 7.0282 +/- 0.17180

@@ -1,0 +1,12 @@
+$ python3 -I scripts/summarize_two_cards.py data/runs-2026-12-05b data/baseline-14b check.json | sed -n 14,24p
+llama-bench, Qwen3.6 on both cards (3 repetitions)
+  layer split   pp512 444.79 +/- 2.39 tok/s  tg128 58.4 +/- 0.07 tok/s
+  tensor split  pp512 547.8 +/- 8.6 tok/s  tg128 46.93 +/- 0.15 tok/s
+
+Server timings (medians per request, tok/s)
+  qwen3.6 speed        n   8  gen  52.5  prompt  106.7 tok/s  total   1.0 min  cut off 3  errors 0
+  qwen3.6 bfcl         n 400  gen  52.3  prompt  223.7 tok/s  total  31.9 min  cut off 3  errors 0
+  qwen3.6 gsm8k        n 100  gen  52.6  prompt  114.9 tok/s  total  10.0 min  cut off 2  errors 0
+  qwen2.5-14b speed    n   8  gen  29.2  prompt  109.5 tok/s  total   1.8 min  cut off 3  errors 0
+  qwen2.5-14b bfcl     n 400  gen  29.2  prompt  170.9 tok/s  total  37.2 min  cut off 7  errors 0
+  qwen2.5-14b gsm8k    n 100  gen  28.3  prompt  122.4 tok/s  total  14.4 min  cut off 0  errors 0

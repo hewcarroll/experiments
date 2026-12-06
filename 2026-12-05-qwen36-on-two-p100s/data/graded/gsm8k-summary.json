@@ -1,0 +1,34 @@
+{
+ "kind": "gsm8k",
+ "n_tasks": 100,
+ "runs": {
+  "gsm8k-qwen14b-q4ks-1gpu": {
+   "n": 100,
+   "passed": 92,
+   "pct": 92.0,
+   "ci95": [
+    85.0,
+    95.9
+   ]
+  },
+  "gsm8k-qwen36-35b-a3b-2gpu": {
+   "n": 100,
+   "passed": 93,
+   "pct": 93.0,
+   "ci95": [
+    86.3,
+    96.6
+   ]
+  }
+ },
+ "pairs": [
+  {
+   "a": "gsm8k-qwen14b-q4ks-1gpu",
+   "b": "gsm8k-qwen36-35b-a3b-2gpu",
+   "n": 100,
+   "a_only": 3,
+   "b_only": 4,
+   "mcnemar_p": 1.0
+  }
+ ]
+}

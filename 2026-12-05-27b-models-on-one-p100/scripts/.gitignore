@@ -1,0 +1,13 @@
+# Downloaded by fetch_inputs.sh: third-party inputs, not republished here
+bfcl_data/
+data/
+gsm8k/
+wikitext-2-raw/
+wikitext-2-raw-v1.zip
+bfcl_tasks.jsonl
+gsm8k_tasks.jsonl
+bfcl_shim/bfcl_eval/eval_checker/ast_eval/ast_checker.py
+bfcl_shim/bfcl_eval/constants/type_mappings.py
+__pycache__/
+# What run_all.sh writes when you repeat the runs
+runs/

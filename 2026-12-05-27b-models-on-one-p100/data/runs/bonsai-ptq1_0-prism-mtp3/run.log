@@ -1,0 +1,7 @@
+[05:50:32] bonsai-ptq1_0-prism-mtp3: starting llama-server --spec-type draft-mtp --spec-draft-n-max 3 --spec-draft-p-min 0.1
+[05:50:35] bonsai-ptq1_0-prism-mtp3: server ready
+[05:50:35] bonsai-ptq1_0-prism-mtp3: speed prompts (8, max 512 tokens, thinking off, temperature 0)
+8 tasks, 0 done, 8 to run
+8/8 last 42.032s gen 13.2 tok/s
+[05:56:00] bonsai-ptq1_0-prism-mtp3: server stopped
+[05:56:00] bonsai-ptq1_0-prism-mtp3: done

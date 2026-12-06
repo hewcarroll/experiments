@@ -1,0 +1,4 @@
+[21:01:43] 256k follow-up: stopping production llama-server
+[21:02:27] q36: long-context 256000 (no time guard)
+[21:52:14] 256k follow-up done
+[21:53:10] production llama-server: active, health {"status":"ok"}

@@ -1,0 +1,13 @@
+bonsai-pq2_0-prism             pp512 168.03 tg128 16.19 | server gen 16.07 prompt 56.4 draft - | ppl 10.2643 | vram 7990 temp 65
+bonsai-pq2_0-prism-mtp1        pp512 - tg128 - | server gen 18.5 prompt 58.5 draft 0.904 | ppl - | vram 8549 temp 64
+bonsai-pq2_0-prism-mtp3        pp512 - tg128 - | server gen 18.47 prompt 53.3 draft 0.571 | ppl - | vram 8866 temp 63
+bonsai-ptq1_0-prism            pp512 63.49 tg128 14.31 | server gen 14.18 prompt 23.7 draft - | ppl - | vram 6855 temp 62
+bonsai-ptq1_0-prism-mtp3       pp512 - tg128 - | server gen 11.14 prompt 25.6 draft 0.571 | ppl - | vram 7730 temp 60
+bonsai-q2_0-b13002             pp512 167.2 tg128 16.42 | server gen 16.12 prompt 61.9 draft - | ppl 10.2688 | vram 8373 temp 64
+qwen14b-q4ks-b13002            pp512 265.4 tg128 29.81 | server gen - prompt - draft - | ppl - | vram 8216 temp 59
+qwen14b-q4ks-lmstudio          pp512 - tg128 - | server gen 29.17 prompt 109.5 draft - | ppl - | vram 11182 temp 69
+saluki-iq2mix-b13002           pp512 158.88 tg128 16.8 | server gen 16.55 prompt 50.3 draft - | ppl 7.0282 | vram 8680 temp 63
+smoke-bonsai                   pp512 - tg128 - | server gen 16.11 prompt 54.8 draft - | ppl - | vram 8357 temp 63
+MTP identity bonsai-pq2_0-prism-mtp1: 8/8 answers identical to bonsai-pq2_0-prism
+MTP identity bonsai-pq2_0-prism-mtp3: 8/8 answers identical to bonsai-pq2_0-prism
+MTP identity bonsai-ptq1_0-prism-mtp3: 8/8 answers identical to bonsai-ptq1_0-prism

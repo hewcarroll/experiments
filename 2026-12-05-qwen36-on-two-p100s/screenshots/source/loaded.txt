@@ -1,0 +1,4 @@
+$ grep -E "q36-f16-262144: (starting|ready)|running with" data/runs-2026-12-05b/window.log
+[19:29:53] q36-f16-262144: starting llama-server -ngl 999 -fa on -sm layer -ts 16,12 -np 1 -t 8 -b 2048 -ub 512 --jinja -cram 0 -c 262144 -ctk f16 -ctv f16
+[19:30:00] q36-f16-262144: ready; VRAM 15927 MiB 11479 MiB 
+[19:30:00] q36: running with KV f16, context 262144

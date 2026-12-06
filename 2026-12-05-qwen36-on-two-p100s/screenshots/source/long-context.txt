@@ -1,0 +1,14 @@
+$ python3 -I scripts/summarize_two_cards.py data/runs-2026-12-05b data/baseline-14b check.json | sed -n 1,13p
+Qwen3.6 loaded with KV/context: f16 262144
+
+Long-context test: 11 questions per length (5 single, 3 valve, 3 two-hop); prompt and gen in tok/s
+  14B, 1 card        8000   9/11  single 5/5 valve 3/3 two-hop 1/3    7906 tok  prompt 221.0  gen 23.5   0.7 min
+  14B, 1 card       31000   6/11  single 4/5 valve 2/3 two-hop 0/3   30825 tok  prompt 149.3  gen 15.6   3.6 min
+  Qwen3.6, 2 cards   8000  11/11  single 5/5 valve 3/3 two-hop 3/3    7806 tok  prompt 457.1  gen 48.9   0.3 min
+  Qwen3.6, 2 cards  31000  11/11  single 5/5 valve 3/3 two-hop 3/3   30735 tok  prompt 370.8  gen 33.5   1.4 min
+  Qwen3.6, 2 cards  64000   9/11  single 5/5 valve 2/3 two-hop 2/3   63819 tok  prompt 265.2  gen 23.2   4.1 min
+  Qwen3.6, 2 cards 128000  11/11  single 5/5 valve 3/3 two-hop 3/3  127761 tok  prompt 162.8  gen 14.7  13.2 min
+  Qwen3.6, 2 cards 192000   9/11  single 5/5 valve 3/3 two-hop 1/3  191798 tok  prompt 116.2  gen 10.9  27.7 min
+  Qwen3.6, 2 cards 256000  skipped by the time guard (estimated 48 min)
+  Qwen3.6, 2 cards 256000  10/11  single 5/5 valve 3/3 two-hop 2/3  255818 tok  prompt  86.3  gen  8.7  49.7 min
+

@@ -1,0 +1,9 @@
+tag=smoke-bonsai
+bin=/home/hew/scratch-models-2026-12-05/bin/llama-b13002-vulkan/llama-b13002
+model=/home/hew/models/eval-2026-12-05/Ternary-Bonsai-2.5-27B-Q2_0.gguf
+extra=
+int_dot_disabled=1
+version: 1.1.1-dev (build 13002, commit e339c7d31)
+built with GNU 11.4.0 for Linux x86_64
+84496171ca79d4d33fb45612a2afd8303ec494baf916281023b7dc9cb3b3b9fa  /home/hew/models/eval-2026-12-05/Ternary-Bonsai-2.5-27B-Q2_0.gguf
+Tesla P100-PCIE-16GB, 580.159.03, 86.00.4D.00.01, 250.00 W

@@ -1,0 +1,9 @@
+tag=bonsai-pq2_0-prism-mtp3
+bin=/home/hew/scratch-models-2026-12-05/bin/llama-prism-b12220-vulkan/llama-prism-b12220-41c86f7
+model=/home/hew/models/eval-2026-12-05/Ternary-Bonsai-2.5-27B-PQ2_0-mtp.gguf
+extra=--spec-type draft-mtp --spec-draft-n-max 3 --spec-draft-p-min 0.1
+int_dot_disabled=1
+version: 0.7.0-dev (build 12220, commit 41c86f7d6)
+built with GNU 11.4.0 for Linux x86_64
+-rw-rw-r-- 1 hew hew 7492338944 Dec  5 00:07 /home/hew/models/eval-2026-12-05/Ternary-Bonsai-2.5-27B-PQ2_0-mtp.gguf
+Tesla P100-PCIE-16GB, 580.159.03, 86.00.4D.00.01, 250.00 W

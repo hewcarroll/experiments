@@ -1,0 +1,11 @@
+[05:28:51] bonsai-pq2_0-prism: llama-bench pp512/tg128, 5 reps
+[05:31:07] bonsai-pq2_0-prism: bench exit 0
+[05:31:07] bonsai-pq2_0-prism: perplexity, wikitext-2 test, 40 chunks of 512
+[05:33:23] bonsai-pq2_0-prism: ppl exit 0: /home/hew/scratch-models-2026-12-05/harness/runs/bonsai-pq2_0-prism/ppl.stderr:Final estimate: PPL = 10.2643 +/- 0.30499
+[05:33:23] bonsai-pq2_0-prism: starting llama-server 
+[05:33:27] bonsai-pq2_0-prism: server ready
+[05:33:27] bonsai-pq2_0-prism: speed prompts (8, max 512 tokens, thinking off, temperature 0)
+8 tasks, 0 done, 8 to run
+8/8 last 33.322s gen 16.1 tok/s
+[05:36:56] bonsai-pq2_0-prism: server stopped
+[05:36:56] bonsai-pq2_0-prism: done

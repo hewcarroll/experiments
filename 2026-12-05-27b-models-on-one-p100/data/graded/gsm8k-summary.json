@@ -1,0 +1,59 @@
+{
+ "kind": "gsm8k",
+ "n_tasks": 100,
+ "runs": {
+  "gsm8k-bonsai-q2_0-b13002": {
+   "n": 100,
+   "passed": 92,
+   "pct": 92.0,
+   "ci95": [
+    85.0,
+    95.9
+   ]
+  },
+  "gsm8k-qwen14b-q4ks-lmstudio": {
+   "n": 100,
+   "passed": 92,
+   "pct": 92.0,
+   "ci95": [
+    85.0,
+    95.9
+   ]
+  },
+  "gsm8k-saluki-iq2mix-b13002": {
+   "n": 100,
+   "passed": 93,
+   "pct": 93.0,
+   "ci95": [
+    86.3,
+    96.6
+   ]
+  }
+ },
+ "pairs": [
+  {
+   "a": "gsm8k-bonsai-q2_0-b13002",
+   "b": "gsm8k-qwen14b-q4ks-lmstudio",
+   "n": 100,
+   "a_only": 3,
+   "b_only": 3,
+   "mcnemar_p": 1.0
+  },
+  {
+   "a": "gsm8k-bonsai-q2_0-b13002",
+   "b": "gsm8k-saluki-iq2mix-b13002",
+   "n": 100,
+   "a_only": 1,
+   "b_only": 2,
+   "mcnemar_p": 1.0
+  },
+  {
+   "a": "gsm8k-qwen14b-q4ks-lmstudio",
+   "b": "gsm8k-saluki-iq2mix-b13002",
+   "n": 100,
+   "a_only": 3,
+   "b_only": 4,
+   "mcnemar_p": 1.0
+  }
+ ]
+}

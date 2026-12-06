@@ -1,0 +1,61 @@
+[04:35:22] qwen14b-q4ks-lmstudio: starting llama-server 
+[04:35:25] qwen14b-q4ks-lmstudio: server ready
+[04:35:25] qwen14b-q4ks-lmstudio: speed prompts (8, max 512 tokens, thinking off, temperature 0)
+8 tasks, 0 done, 8 to run
+8/8 last 18.622s gen 28.8 tok/s
+[04:37:13] qwen14b-q4ks-lmstudio: BFCL v4 sample (400, thinking off, temperature 0)
+400 tasks, 0 done, 400 to run
+10/400 last 3.621s gen 29.3 tok/s
+20/400 last 2.221s gen 30.0 tok/s
+30/400 last 2.947s gen 29.6 tok/s
+40/400 last 2.876s gen 29.4 tok/s
+50/400 last 2.748s gen 29.7 tok/s
+60/400 last 2.565s gen 29.8 tok/s
+70/400 last 2.803s gen 29.7 tok/s
+80/400 last 2.809s gen 29.7 tok/s
+90/400 last 3.809s gen 29.5 tok/s
+100/400 last 3.379s gen 29.9 tok/s
+110/400 last 3.301s gen 29.9 tok/s
+120/400 last 3.241s gen 29.9 tok/s
+130/400 last 4.52s gen 28.8 tok/s
+140/400 last 4.784s gen 29.4 tok/s
+150/400 last 3.583s gen 29.7 tok/s
+160/400 last 4.05s gen 29.6 tok/s
+170/400 last 7.26s gen 29.0 tok/s
+180/400 last 3.501s gen 29.1 tok/s
+190/400 last 6.078s gen 29.2 tok/s
+200/400 last 4.095s gen 29.3 tok/s
+210/400 last 7.13s gen 29.0 tok/s
+220/400 last 3.85s gen 29.4 tok/s
+230/400 last 7.249s gen 29.0 tok/s
+240/400 last 4.775s gen 28.9 tok/s
+250/400 last 4.37s gen 28.9 tok/s
+260/400 last 6.668s gen 28.6 tok/s
+270/400 last 4.582s gen 29.0 tok/s
+280/400 last 6.493s gen 29.0 tok/s
+290/400 last 8.786s gen 28.6 tok/s
+300/400 last 9.734s gen 27.8 tok/s
+310/400 last 7.373s gen 28.1 tok/s
+320/400 last 10.49s gen 27.7 tok/s
+330/400 last 19.059s gen 28.0 tok/s
+340/400 last 3.094s gen 28.7 tok/s
+350/400 last 2.925s gen 28.8 tok/s
+360/400 last 10.775s gen 28.1 tok/s
+370/400 last 4.228s gen 28.5 tok/s
+380/400 last 3.861s gen 28.6 tok/s
+390/400 last 3.887s gen 28.5 tok/s
+400/400 last 39.549s gen 27.4 tok/s
+[05:14:22] qwen14b-q4ks-lmstudio: GSM8K sample (150, thinking off, temperature 0)
+100 tasks, 0 done, 100 to run
+10/100 last 7.249s gen 28.4 tok/s
+20/100 last 7.477s gen 28.4 tok/s
+30/100 last 7.579s gen 28.4 tok/s
+40/100 last 7.31s gen 28.4 tok/s
+50/100 last 8.905s gen 28.3 tok/s
+60/100 last 7.216s gen 28.4 tok/s
+70/100 last 10.702s gen 28.3 tok/s
+80/100 last 8.704s gen 28.3 tok/s
+90/100 last 9.565s gen 28.3 tok/s
+100/100 last 10.038s gen 28.3 tok/s
+[05:28:50] qwen14b-q4ks-lmstudio: server stopped
+[05:28:50] qwen14b-q4ks-lmstudio: done

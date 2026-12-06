@@ -1,0 +1,24 @@
+OK /home/hew/scratch-models-2026-12-05/bin/llama-b13002-vulkan.tar.gz
+OK /home/hew/scratch-models-2026-12-05/bin/llama-prism-b12220-vulkan.tar.gz
+OK /home/hew/models/eval-2026-12-05/Ternary-Bonsai-2.5-27B-Q2_0.gguf
+OK /home/hew/models/eval-2026-12-05/Underdog-Saluki-27B-1.0-IQ2-mix.gguf
+OK /home/hew/models/eval-2026-12-05/Ternary-Bonsai-2.5-27B-PQ2_0-mtp.gguf
+OK /home/hew/models/eval-2026-12-05/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf
+/home/hew/models/eval-2026-12-05:
+total 28610176
+drwxrwxr-x 2 hew hew       4096 Dec  5 00:07 .
+drwxrwxr-x 5 hew hew       4096 Dec  5 00:02 ..
+-rw-rw-r-- 1 hew hew 7492338944 Dec  5 00:07 Ternary-Bonsai-2.5-27B-PQ2_0-mtp.gguf
+-rw-rw-r-- 1 hew hew 6232818944 Dec  5 00:08 Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf
+-rw-rw-r-- 1 hew hew 7673194848 Dec  5 00:03 Ternary-Bonsai-2.5-27B-Q2_0.gguf
+-rw-rw-r-- 1 hew hew 7898369152 Dec  5 00:05 Underdog-Saluki-27B-1.0-IQ2-mix.gguf
+
+/home/hew/scratch-models-2026-12-05/bin:
+total 68912
+drwxrwxr-x 4 hew hew     4096 Dec  5 00:03 .
+drwxrwxr-x 4 hew hew     4096 Dec  5 00:07 ..
+drwxrwxr-x 3 hew hew     4096 Dec  5 00:03 llama-b13002-vulkan
+-rw-rw-r-- 1 hew hew 36525023 Dec  5 00:02 llama-b13002-vulkan.tar.gz
+drwxr-xr-x 3 hew hew     4096 Nov 25 11:59 llama-prism-b12220-vulkan
+-rw-rw-r-- 1 hew hew 34014604 Dec  5 00:02 llama-prism-b12220-vulkan.tar.gz
+DONE

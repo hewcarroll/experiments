@@ -1,0 +1,13 @@
+bfcl-qwen14b-q4ks-1gpu                         354/400   88.5%  CI (85.0, 91.3)
+    irrelevance           58/80   72.5%
+    multiple              75/80   93.8%
+    parallel              70/80   87.5%
+    parallel_multiple     75/80   93.8%
+    simple_python         76/80   95.0%
+bfcl-qwen36-35b-a3b-2gpu                       354/400   88.5%  CI (85.0, 91.3)
+    irrelevance           71/80   88.8%
+    multiple              70/80   87.5%
+    parallel              68/80   85.0%
+    parallel_multiple     72/80   90.0%
+    simple_python         73/80   91.2%
+bfcl-qwen14b-q4ks-1gpu vs bfcl-qwen36-35b-a3b-2gpu: 26 vs 26 discordant, McNemar p=1.0

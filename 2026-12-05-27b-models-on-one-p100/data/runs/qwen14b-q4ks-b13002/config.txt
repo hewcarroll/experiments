@@ -1,0 +1,9 @@
+tag=qwen14b-q4ks-b13002
+bin=/home/hew/scratch-models-2026-12-05/bin/llama-b13002-vulkan/llama-b13002
+model=/home/hew/.lmstudio/models/bartowski/Qwen2.5-14B-Instruct-GGUF/Qwen2.5-14B-Instruct-Q4_K_S.gguf
+extra=
+int_dot_disabled=1
+version: 1.1.1-dev (build 13002, commit e339c7d31)
+built with GNU 11.4.0 for Linux x86_64
+-rw-rw-r-- 1 hew hew 8573431936 Jul  4 01:02 /home/hew/.lmstudio/models/bartowski/Qwen2.5-14B-Instruct-GGUF/Qwen2.5-14B-Instruct-Q4_K_S.gguf
+Tesla P100-PCIE-16GB, 580.159.03, 86.00.4D.00.01, 250.00 W

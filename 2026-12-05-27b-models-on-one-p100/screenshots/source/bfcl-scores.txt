@@ -1,0 +1,22 @@
+$ scripts/grade_all.sh data/runs regrade qwen14b-q4ks-lmstudio bonsai-q2_0-b13002 saluki-iq2mix-b13002 | head -21
+bfcl-bonsai-q2_0-b13002                        364/400   91.0%  CI (87.8, 93.4)
+    irrelevance           70/80   87.5%
+    multiple              78/80   97.5%
+    parallel              71/80   88.8%
+    parallel_multiple     67/80   83.8%
+    simple_python         78/80   97.5%
+bfcl-qwen14b-q4ks-lmstudio                     354/400   88.5%  CI (85.0, 91.3)
+    irrelevance           58/80   72.5%
+    multiple              75/80   93.8%
+    parallel              70/80   87.5%
+    parallel_multiple     75/80   93.8%
+    simple_python         76/80   95.0%
+bfcl-saluki-iq2mix-b13002                      357/400   89.2%  CI (85.8, 91.9)
+    irrelevance           62/80   77.5%
+    multiple              79/80   98.8%
+    parallel              72/80   90.0%
+    parallel_multiple     68/80   85.0%
+    simple_python         76/80   95.0%
+bfcl-bonsai-q2_0-b13002 vs bfcl-qwen14b-q4ks-lmstudio: 25 vs 15 discordant, McNemar p=0.1539
+bfcl-bonsai-q2_0-b13002 vs bfcl-saluki-iq2mix-b13002: 19 vs 12 discordant, McNemar p=0.281
+bfcl-qwen14b-q4ks-lmstudio vs bfcl-saluki-iq2mix-b13002: 22 vs 25 discordant, McNemar p=0.7709

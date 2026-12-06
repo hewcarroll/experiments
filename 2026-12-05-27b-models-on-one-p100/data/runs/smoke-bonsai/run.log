@@ -1,0 +1,7 @@
+[00:09:55] smoke-bonsai: starting llama-server 
+[00:10:24] smoke-bonsai: server ready
+[00:10:24] smoke-bonsai: speed prompts (8, max 512 tokens, thinking off, temperature 0)
+8 tasks, 0 done, 8 to run
+8/8 last 33.252s gen 16.1 tok/s
+[00:13:54] smoke-bonsai: server stopped
+[00:13:54] smoke-bonsai: done

@@ -1,0 +1,200 @@
+{
+ "kind": "bfcl",
+ "n_tasks": 400,
+ "runs": {
+  "ctrl_gold": {
+   "n": 400,
+   "passed": 400,
+   "pct": 100.0,
+   "ci95": [
+    99.0,
+    100.0
+   ],
+   "by_category": {
+    "irrelevance": {
+     "n": 80,
+     "passed": 80,
+     "pct": 100.0,
+     "ci95": [
+      95.4,
+      100.0
+     ]
+    },
+    "multiple": {
+     "n": 80,
+     "passed": 80,
+     "pct": 100.0,
+     "ci95": [
+      95.4,
+      100.0
+     ]
+    },
+    "parallel": {
+     "n": 80,
+     "passed": 80,
+     "pct": 100.0,
+     "ci95": [
+      95.4,
+      100.0
+     ]
+    },
+    "parallel_multiple": {
+     "n": 80,
+     "passed": 80,
+     "pct": 100.0,
+     "ci95": [
+      95.4,
+      100.0
+     ]
+    },
+    "simple_python": {
+     "n": 80,
+     "passed": 80,
+     "pct": 100.0,
+     "ci95": [
+      95.4,
+      100.0
+     ]
+    }
+   }
+  },
+  "ctrl_wrong": {
+   "n": 400,
+   "passed": 0,
+   "pct": 0.0,
+   "ci95": [
+    0.0,
+    1.0
+   ],
+   "by_category": {
+    "irrelevance": {
+     "n": 80,
+     "passed": 0,
+     "pct": 0.0,
+     "ci95": [
+      -0.0,
+      4.6
+     ]
+    },
+    "multiple": {
+     "n": 80,
+     "passed": 0,
+     "pct": 0.0,
+     "ci95": [
+      -0.0,
+      4.6
+     ]
+    },
+    "parallel": {
+     "n": 80,
+     "passed": 0,
+     "pct": 0.0,
+     "ci95": [
+      -0.0,
+      4.6
+     ]
+    },
+    "parallel_multiple": {
+     "n": 80,
+     "passed": 0,
+     "pct": 0.0,
+     "ci95": [
+      -0.0,
+      4.6
+     ]
+    },
+    "simple_python": {
+     "n": 80,
+     "passed": 0,
+     "pct": 0.0,
+     "ci95": [
+      -0.0,
+      4.6
+     ]
+    }
+   }
+  },
+  "ctrl_nocall": {
+   "n": 400,
+   "passed": 80,
+   "pct": 20.0,
+   "ci95": [
+    16.4,
+    24.2
+   ],
+   "by_category": {
+    "irrelevance": {
+     "n": 80,
+     "passed": 80,
+     "pct": 100.0,
+     "ci95": [
+      95.4,
+      100.0
+     ]
+    },
+    "multiple": {
+     "n": 80,
+     "passed": 0,
+     "pct": 0.0,
+     "ci95": [
+      -0.0,
+      4.6
+     ]
+    },
+    "parallel": {
+     "n": 80,
+     "passed": 0,
+     "pct": 0.0,
+     "ci95": [
+      -0.0,
+      4.6
+     ]
+    },
+    "parallel_multiple": {
+     "n": 80,
+     "passed": 0,
+     "pct": 0.0,
+     "ci95": [
+      -0.0,
+      4.6
+     ]
+    },
+    "simple_python": {
+     "n": 80,
+     "passed": 0,
+     "pct": 0.0,
+     "ci95": [
+      -0.0,
+      4.6
+     ]
+    }
+   }
+  }
+ },
+ "pairs": [
+  {
+   "a": "ctrl_gold",
+   "b": "ctrl_wrong",
+   "n": 400,
+   "a_only": 400,
+   "b_only": 0,
+   "mcnemar_p": 0.0
+  },
+  {
+   "a": "ctrl_gold",
+   "b": "ctrl_nocall",
+   "n": 400,
+   "a_only": 320,
+   "b_only": 0,
+   "mcnemar_p": 0.0
+  },
+  {
+   "a": "ctrl_wrong",
+   "b": "ctrl_nocall",
+   "n": 400,
+   "a_only": 0,
+   "b_only": 80,
+   "mcnemar_p": 0.0
+  }
+ ]
+}

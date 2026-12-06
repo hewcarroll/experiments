@@ -1,0 +1,9 @@
+$ jq -r '.[] | "\(input_filename | split("/")[-2:] | join("/"))  \(if .n_prompt > 0 then "pp\(.n_prompt)" else "tg\(.n_gen)" end)  \(.avg_ts * 100 | round / 100) tok/s"' data/runs/{bonsai-q2_0-b13002,saluki-iq2mix-b13002}/bench{,-intdot-on}.json
+bonsai-q2_0-b13002/bench.json  pp512  167.2 tok/s
+bonsai-q2_0-b13002/bench.json  tg128  16.42 tok/s
+bonsai-q2_0-b13002/bench-intdot-on.json  pp512  7.64 tok/s
+bonsai-q2_0-b13002/bench-intdot-on.json  tg128  15.89 tok/s
+saluki-iq2mix-b13002/bench.json  pp512  158.88 tok/s
+saluki-iq2mix-b13002/bench.json  tg128  16.8 tok/s
+saluki-iq2mix-b13002/bench-intdot-on.json  pp512  32.75 tok/s
+saluki-iq2mix-b13002/bench-intdot-on.json  tg128  13.63 tok/s

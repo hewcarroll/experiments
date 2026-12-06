@@ -1,0 +1,17 @@
+[19:21:02] window start; stopping production llama-server
+[19:22:36] q14: starting llama-server --device Vulkan0 -ngl 999 --jinja -c 32768 --parallel 1 -t 8 -b 1024 -ub 512
+[19:22:40] q14: ready; VRAM 14230 MiB 1 MiB 
+[19:22:40] q14: long-context 8000,31000
+[19:27:13] q36: llama-bench pp512/tg128 x3, both cards (layer split 16/12)
+[19:29:33] q36: bench exit 0
+[19:29:33] q36: llama-bench again with -sm tensor (true tensor split; may not be supported on Vulkan)
+[19:29:53] q36: tensor-split bench exit 0
+[19:29:53] q36-f16-262144: starting llama-server -ngl 999 -fa on -sm layer -ts 16,12 -np 1 -t 8 -b 2048 -ub 512 --jinja -cram 0 -c 262144 -ctk f16 -ctv f16
+[19:30:00] q36-f16-262144: ready; VRAM 15927 MiB 11479 MiB 
+[19:30:00] q36: running with KV f16, context 262144
+[19:30:13] q36: long-context 8000,31000,64000,128000,192000,256000
+[20:17:25] q36: speed prompts (8)
+[20:18:27] q36: BFCL 400
+[20:50:19] q36: GSM8K 100
+[21:00:22] window done
+[21:01:22] production llama-server: active, health {"status":"ok"}

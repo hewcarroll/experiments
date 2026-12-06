@@ -1,0 +1,3 @@
+gsm8k-qwen14b-q4ks-1gpu                         92/100   92.0%  CI (85.0, 95.9)
+gsm8k-qwen36-35b-a3b-2gpu                       93/100   93.0%  CI (86.3, 96.6)
+gsm8k-qwen14b-q4ks-1gpu vs gsm8k-qwen36-35b-a3b-2gpu: 3 vs 4 discordant, McNemar p=1.0

@@ -1,0 +1,20 @@
+# kala system unit: /etc/systemd/system/gpu-fan.service (installed by install.sh)
+[Unit]
+Description=gpu-fan v3: each P100 duct fan follows its own card, case and CPU fans the higher demand (the P100s have no fans of their own)
+After=systemd-modules-load.service
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/usr/bin/python3 -I /usr/local/sbin/gpu-fan
+# After any stop or crash: all headers to 100 % until the restart takes over again.
+ExecStopPost=/usr/bin/python3 -I /usr/local/sbin/gpu-fan full
+Restart=always
+RestartSec=5
+Nice=-5
+NoNewPrivileges=yes
+ProtectSystem=full
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

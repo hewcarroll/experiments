@@ -1,0 +1,9 @@
+[05:43:22] bonsai-ptq1_0-prism: llama-bench pp512/tg128, 5 reps
+[05:46:20] bonsai-ptq1_0-prism: bench exit 0
+[05:46:20] bonsai-ptq1_0-prism: starting llama-server 
+[05:46:25] bonsai-ptq1_0-prism: server ready
+[05:46:25] bonsai-ptq1_0-prism: speed prompts (8, max 512 tokens, thinking off, temperature 0)
+8 tasks, 0 done, 8 to run
+8/8 last 39.544s gen 14.2 tok/s
+[05:50:32] bonsai-ptq1_0-prism: server stopped
+[05:50:32] bonsai-ptq1_0-prism: done

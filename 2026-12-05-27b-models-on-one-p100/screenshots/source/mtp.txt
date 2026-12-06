@@ -1,0 +1,9 @@
+$ python3 -I scripts/summarize.py data/runs check.json | grep -E "prism|MTP"
+bonsai-pq2_0-prism             pp512 168.03 tg128 16.19 | server gen 16.07 prompt 56.4 draft - | ppl 10.2643 | vram 7990 temp 65
+bonsai-pq2_0-prism-mtp1        pp512 - tg128 - | server gen 18.5 prompt 58.5 draft 0.904 | ppl - | vram 8549 temp 64
+bonsai-pq2_0-prism-mtp3        pp512 - tg128 - | server gen 18.47 prompt 53.3 draft 0.571 | ppl - | vram 8866 temp 63
+bonsai-ptq1_0-prism            pp512 63.49 tg128 14.31 | server gen 14.18 prompt 23.7 draft - | ppl - | vram 6855 temp 62
+bonsai-ptq1_0-prism-mtp3       pp512 - tg128 - | server gen 11.14 prompt 25.6 draft 0.571 | ppl - | vram 7730 temp 60
+MTP identity bonsai-pq2_0-prism-mtp1: 8/8 answers identical to bonsai-pq2_0-prism
+MTP identity bonsai-pq2_0-prism-mtp3: 8/8 answers identical to bonsai-pq2_0-prism
+MTP identity bonsai-ptq1_0-prism-mtp3: 8/8 answers identical to bonsai-ptq1_0-prism

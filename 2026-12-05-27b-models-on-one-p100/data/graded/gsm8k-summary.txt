@@ -1,0 +1,6 @@
+gsm8k-bonsai-q2_0-b13002                        92/100   92.0%  CI (85.0, 95.9)
+gsm8k-qwen14b-q4ks-lmstudio                     92/100   92.0%  CI (85.0, 95.9)
+gsm8k-saluki-iq2mix-b13002                      93/100   93.0%  CI (86.3, 96.6)
+gsm8k-bonsai-q2_0-b13002 vs gsm8k-qwen14b-q4ks-lmstudio: 3 vs 3 discordant, McNemar p=1.0
+gsm8k-bonsai-q2_0-b13002 vs gsm8k-saluki-iq2mix-b13002: 1 vs 2 discordant, McNemar p=1.0
+gsm8k-qwen14b-q4ks-lmstudio vs gsm8k-saluki-iq2mix-b13002: 3 vs 4 discordant, McNemar p=1.0

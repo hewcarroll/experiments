@@ -1,0 +1,21 @@
+ctrl_gold                                      400/400  100.0%  CI (99.0, 100.0)
+    irrelevance           80/80  100.0%
+    multiple              80/80  100.0%
+    parallel              80/80  100.0%
+    parallel_multiple     80/80  100.0%
+    simple_python         80/80  100.0%
+ctrl_wrong                                       0/400    0.0%  CI (0.0, 1.0)
+    irrelevance            0/80    0.0%
+    multiple               0/80    0.0%
+    parallel               0/80    0.0%
+    parallel_multiple      0/80    0.0%
+    simple_python          0/80    0.0%
+ctrl_nocall                                     80/400   20.0%  CI (16.4, 24.2)
+    irrelevance           80/80  100.0%
+    multiple               0/80    0.0%
+    parallel               0/80    0.0%
+    parallel_multiple      0/80    0.0%
+    simple_python          0/80    0.0%
+ctrl_gold vs ctrl_wrong: 400 vs 0 discordant, McNemar p=0.0
+ctrl_gold vs ctrl_nocall: 320 vs 0 discordant, McNemar p=0.0
+ctrl_wrong vs ctrl_nocall: 0 vs 80 discordant, McNemar p=0.0

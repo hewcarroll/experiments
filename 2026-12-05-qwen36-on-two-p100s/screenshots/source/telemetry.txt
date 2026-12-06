@@ -1,0 +1,6 @@
+$ python3 -I scripts/summarize_two_cards.py data/runs-2026-12-05b data/baseline-14b check.json | sed -n 26,31p
+Telemetry (busy = utilization >= 50 %)
+  window          gpu0  max 74 C  busy median 70 C  1328 MHz  147 W mean, 205 max  15933 MiB  slowdown 0 s
+  window          gpu1  max 73 C  busy median 70 C  1328 MHz  125 W mean, 179 max  12064 MiB  slowdown 0 s
+  256k follow-up  gpu0  max 78 C  busy median 70 C  1328 MHz  150 W mean, 182 max  15939 MiB  slowdown 0 s
+  256k follow-up  gpu1  max 76 C  busy median 70 C  1328 MHz  126 W mean, 170 max  12187 MiB  slowdown 0 s

@@ -1,0 +1,30 @@
+Qwen3.6 loaded with KV/context: f16 262144
+
+Long-context test: 11 questions per length (5 single, 3 valve, 3 two-hop); prompt and gen in tok/s
+  14B, 1 card        8000   9/11  single 5/5 valve 3/3 two-hop 1/3    7906 tok  prompt 221.0  gen 23.5   0.7 min
+  14B, 1 card       31000   6/11  single 4/5 valve 2/3 two-hop 0/3   30825 tok  prompt 149.3  gen 15.6   3.6 min
+  Qwen3.6, 2 cards   8000  11/11  single 5/5 valve 3/3 two-hop 3/3    7806 tok  prompt 457.1  gen 48.9   0.3 min
+  Qwen3.6, 2 cards  31000  11/11  single 5/5 valve 3/3 two-hop 3/3   30735 tok  prompt 370.8  gen 33.5   1.4 min
+  Qwen3.6, 2 cards  64000   9/11  single 5/5 valve 2/3 two-hop 2/3   63819 tok  prompt 265.2  gen 23.2   4.1 min
+  Qwen3.6, 2 cards 128000  11/11  single 5/5 valve 3/3 two-hop 3/3  127761 tok  prompt 162.8  gen 14.7  13.2 min
+  Qwen3.6, 2 cards 192000   9/11  single 5/5 valve 3/3 two-hop 1/3  191798 tok  prompt 116.2  gen 10.9  27.7 min
+  Qwen3.6, 2 cards 256000  skipped by the time guard (estimated 48 min)
+  Qwen3.6, 2 cards 256000  10/11  single 5/5 valve 3/3 two-hop 2/3  255818 tok  prompt  86.3  gen  8.7  49.7 min
+
+llama-bench, Qwen3.6 on both cards (3 repetitions)
+  layer split   pp512 444.79 +/- 2.39 tok/s  tg128 58.4 +/- 0.07 tok/s
+  tensor split  pp512 547.8 +/- 8.6 tok/s  tg128 46.93 +/- 0.15 tok/s
+
+Server timings (medians per request, tok/s)
+  qwen3.6 speed        n   8  gen  52.5  prompt  106.7 tok/s  total   1.0 min  cut off 3  errors 0
+  qwen3.6 bfcl         n 400  gen  52.3  prompt  223.7 tok/s  total  31.9 min  cut off 3  errors 0
+  qwen3.6 gsm8k        n 100  gen  52.6  prompt  114.9 tok/s  total  10.0 min  cut off 2  errors 0
+  qwen2.5-14b speed    n   8  gen  29.2  prompt  109.5 tok/s  total   1.8 min  cut off 3  errors 0
+  qwen2.5-14b bfcl     n 400  gen  29.2  prompt  170.9 tok/s  total  37.2 min  cut off 7  errors 0
+  qwen2.5-14b gsm8k    n 100  gen  28.3  prompt  122.4 tok/s  total  14.4 min  cut off 0  errors 0
+
+Telemetry (busy = utilization >= 50 %)
+  window          gpu0  max 74 C  busy median 70 C  1328 MHz  147 W mean, 205 max  15933 MiB  slowdown 0 s
+  window          gpu1  max 73 C  busy median 70 C  1328 MHz  125 W mean, 179 max  12064 MiB  slowdown 0 s
+  256k follow-up  gpu0  max 78 C  busy median 70 C  1328 MHz  150 W mean, 182 max  15939 MiB  slowdown 0 s
+  256k follow-up  gpu1  max 76 C  busy median 70 C  1328 MHz  126 W mean, 170 max  12187 MiB  slowdown 0 s

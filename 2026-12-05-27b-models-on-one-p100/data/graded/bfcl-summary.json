@@ -1,0 +1,200 @@
+{
+ "kind": "bfcl",
+ "n_tasks": 400,
+ "runs": {
+  "bfcl-bonsai-q2_0-b13002": {
+   "n": 400,
+   "passed": 364,
+   "pct": 91.0,
+   "ci95": [
+    87.8,
+    93.4
+   ],
+   "by_category": {
+    "irrelevance": {
+     "n": 80,
+     "passed": 70,
+     "pct": 87.5,
+     "ci95": [
+      78.5,
+      93.1
+     ]
+    },
+    "multiple": {
+     "n": 80,
+     "passed": 78,
+     "pct": 97.5,
+     "ci95": [
+      91.3,
+      99.3
+     ]
+    },
+    "parallel": {
+     "n": 80,
+     "passed": 71,
+     "pct": 88.8,
+     "ci95": [
+      80.0,
+      94.0
+     ]
+    },
+    "parallel_multiple": {
+     "n": 80,
+     "passed": 67,
+     "pct": 83.8,
+     "ci95": [
+      74.2,
+      90.3
+     ]
+    },
+    "simple_python": {
+     "n": 80,
+     "passed": 78,
+     "pct": 97.5,
+     "ci95": [
+      91.3,
+      99.3
+     ]
+    }
+   }
+  },
+  "bfcl-qwen14b-q4ks-lmstudio": {
+   "n": 400,
+   "passed": 354,
+   "pct": 88.5,
+   "ci95": [
+    85.0,
+    91.3
+   ],
+   "by_category": {
+    "irrelevance": {
+     "n": 80,
+     "passed": 58,
+     "pct": 72.5,
+     "ci95": [
+      61.9,
+      81.1
+     ]
+    },
+    "multiple": {
+     "n": 80,
+     "passed": 75,
+     "pct": 93.8,
+     "ci95": [
+      86.2,
+      97.3
+     ]
+    },
+    "parallel": {
+     "n": 80,
+     "passed": 70,
+     "pct": 87.5,
+     "ci95": [
+      78.5,
+      93.1
+     ]
+    },
+    "parallel_multiple": {
+     "n": 80,
+     "passed": 75,
+     "pct": 93.8,
+     "ci95": [
+      86.2,
+      97.3
+     ]
+    },
+    "simple_python": {
+     "n": 80,
+     "passed": 76,
+     "pct": 95.0,
+     "ci95": [
+      87.8,
+      98.0
+     ]
+    }
+   }
+  },
+  "bfcl-saluki-iq2mix-b13002": {
+   "n": 400,
+   "passed": 357,
+   "pct": 89.2,
+   "ci95": [
+    85.8,
+    91.9
+   ],
+   "by_category": {
+    "irrelevance": {
+     "n": 80,
+     "passed": 62,
+     "pct": 77.5,
+     "ci95": [
+      67.2,
+      85.3
+     ]
+    },
+    "multiple": {
+     "n": 80,
+     "passed": 79,
+     "pct": 98.8,
+     "ci95": [
+      93.3,
+      99.8
+     ]
+    },
+    "parallel": {
+     "n": 80,
+     "passed": 72,
+     "pct": 90.0,
+     "ci95": [
+      81.5,
+      94.8
+     ]
+    },
+    "parallel_multiple": {
+     "n": 80,
+     "passed": 68,
+     "pct": 85.0,
+     "ci95": [
+      75.6,
+      91.2
+     ]
+    },
+    "simple_python": {
+     "n": 80,
+     "passed": 76,
+     "pct": 95.0,
+     "ci95": [
+      87.8,
+      98.0
+     ]
+    }
+   }
+  }
+ },
+ "pairs": [
+  {
+   "a": "bfcl-bonsai-q2_0-b13002",
+   "b": "bfcl-qwen14b-q4ks-lmstudio",
+   "n": 400,
+   "a_only": 25,
+   "b_only": 15,
+   "mcnemar_p": 0.1539
+  },
+  {
+   "a": "bfcl-bonsai-q2_0-b13002",
+   "b": "bfcl-saluki-iq2mix-b13002",
+   "n": 400,
+   "a_only": 19,
+   "b_only": 12,
+   "mcnemar_p": 0.281
+  },
+  {
+   "a": "bfcl-qwen14b-q4ks-lmstudio",
+   "b": "bfcl-saluki-iq2mix-b13002",
+   "n": 400,
+   "a_only": 22,
+   "b_only": 25,
+   "mcnemar_p": 0.7709
+  }
+ ]
+}
